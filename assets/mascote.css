@@ -50,3 +50,23 @@
 @media(max-width:450px){.nyx-wardrobe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topstatus{gap:5px}#mascot-toggle{min-width:30px}}
 @media(prefers-reduced-motion:reduce){#mascot-popup .mascot-pose,#mascot-popup .nyx-zzz{animation:none!important}}
 @media print{#nyx-wardrobe{display:none!important}}
+
+/* Alfa 1.3 | interação, coleção ilustrada e bestiário */
+#nyx-summon{padding:5px 8px;color:#efb8f5;background:#25152e;border:1px solid #694185;border-radius:8px;font-size:12px;min-height:30px}
+#nyx-summon:disabled{opacity:.4}
+#mascot-popup .mascot-face{padding:0;border:1px solid var(--nyx-accent,#df8bd9);pointer-events:auto;cursor:pointer;display:block}
+#mascot-popup .mascot-face:focus-visible,#nyx-summon:focus-visible{outline:2px solid #f5a5ff;outline-offset:2px}
+.nyx-look{position:absolute;inset:0;background:url("nyx-trajes.svg") 0 50% / 600% 100% no-repeat}
+.nyx-look[hidden],.nyx-combo[hidden]{display:none!important}
+.nyx-combo{color:#ffdc83;font-weight:bold}
+.nyx-card-art{width:104px;height:104px;background-image:url("nyx-trajes.svg");background-size:600% 100%;background-repeat:no-repeat}
+.nyx-outfit-card>span:not(.nyx-card-art){font-size:11px}
+.nyx-bestiary{border-top:1px solid #51395f;margin-top:24px;padding-top:18px}
+.nyx-pet-row{display:flex;align-items:center;gap:16px}
+.nyx-pet-art{flex:0 0 96px;height:96px;border:1px solid #76518f;border-radius:14px;background:url("nyx-trajes.svg") 100% 50% / 600% 100% no-repeat}
+.nyx-pet-art.locked{filter:grayscale(1);opacity:.35}
+#mascot-popup[data-kind="combo"],#mascot-popup[data-kind="perfect"],#mascot-popup[data-kind="star"]{border-color:#e4b568;box-shadow:0 0 22px #d99c4155}
+#mascot-popup[data-kind="combo"] .mascot-face,#mascot-popup[data-kind="perfect"] .mascot-face,#mascot-popup[data-kind="star"] .mascot-face,#mascot-popup[data-kind="tap"] .mascot-face,#mascot-popup[data-kind="cat"] .mascot-face{animation:mascot-hop .65s ease 2}
+@media(max-width:450px){#nyx-summon{font-size:11px;padding:4px}.nyx-card-art{width:82px;height:82px}.nyx-pet-art{flex-basis:72px;height:72px}}
+@media(prefers-reduced-motion:reduce){#mascot-popup .mascot-face{animation:none!important}}
+@media print{#nyx-summon{display:none!important}}
