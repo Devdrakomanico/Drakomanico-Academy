@@ -1,4 +1,4 @@
-/* Nyx 1.3 | feedback visual, coleção e companheiros */
+/* Nyx 1.4 | anime, familiares e preferências */
 (() => {
   'use strict';
   const host=document.querySelector('.topstatus');
@@ -26,12 +26,14 @@
     ['IA','Dá ao agente contexto, limites e critérios de aceite.','Revisa o diff e testa o resultado antes de aceitar o código.']
   ];
   let selected=get(wardrobeKey,'classic'),enabled=get(pref,'1')!=='0',secrets=new Set();
-  try{const a=JSON.parse(get(secretKey,'[]'));if(Array.isArray(a))secrets=new Set(a.filter(x=>['star','cat'].includes(x)))}catch{}
+  try{const a=JSON.parse(get(secretKey,'[]'));if(Array.isArray(a))secrets=new Set(a.filter(x=>['star','cat','bat','dragon'].includes(x)))}catch{}
   const allowed=(id,lvl=level())=>outfits.some(o=>o.id===id&&lvl>=o.lvl);
   const activeOutfit=()=>outfits.find(o=>o.id===selected&&allowed(o.id))||outfits[0];
   function equip(id){if(!allowed(id))return false;selected=id;put(wardrobeKey,id);return true}
   function discover(id){if(secrets.has(id))return false;secrets.add(id);put(secretKey,JSON.stringify([...secrets]));return true}
   const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const pets=[{id:'byte',name:'Byte',frame:5,secret:'cat',need:()=>labs()>0,desc:'Gatinho que caça bugs em teoria.',lock:'Conclui 1 laboratório.'},{id:'lumen',name:'Lumen',frame:6,secret:'bat',need:()=>passed()>=3,desc:'Morceguinha que patrulha os portais.',lock:'Aprova 3 módulos.'},{id:'ember',name:'Ember',frame:7,secret:'dragon',need:()=>state.final>=70,desc:'Dragão de runas que guarda os deploys.',lock:'Aprova o desafio final.'}];
+  let petFrame=5,artEpoch=0;const still=()=>motion.matches||window.academySoul?.settings().motion===false;
   const toggle=document.createElement('button'),summon=document.createElement('button');
   toggle.id='mascot-toggle';toggle.type='button';summon.id='nyx-summon';summon.type='button';summon.textContent='Nyx';summon.title='Conversar com Nyx';host.append(summon,toggle);
   const popup=document.createElement('aside');popup.id='mascot-popup';popup.hidden=true;popup.setAttribute('aria-label','Nyx, mascote da academia');
@@ -59,6 +61,7 @@
     outfit:['Look novo equipado! Gostou? 💜'],
     tap:['Hihi! Eu também gosto de companhia.','Meu gatinho se chama Byte. Ele caça bugs... em teoria.','Não esquece de fazer pausas quando precisar!'],
     cat:['Mrrp! Byte recebeu carinho. 🐈‍⬛','Byte ronrona: purr.exe executado com sucesso.'],
+    bat:['Lumen bate as asinhas! A biblioteca ganhou uma patrulheira.'],dragon:['Ember cospe uma estrelinha arcana! 🐉'],mission:['Missão concluída! Essa experiência é da vida real, não só da prova.'],
     star:['Uma estrelinha secreta apareceu! ✦ Tu encontrou um segredo da Nyx.'],
     combo:['Três acertos seguidos! Combo de conhecimento!'],
     perfect:['Cinco acertos seguidos! Dança arcana desbloqueada nesta tentativa!']
@@ -68,7 +71,7 @@
     correct:[2,true],wrong:[1,false],exam:[2,false,'special'],passed:[2,true],labDone:[2,true],
     retry:[1,false],level:[2,true],victory:[2,true],teacher:[0,false,'special'],witch:[2,false,'special'],
     sleep:[1,false,'special'],wake:[3,false],outfit:[3,false],tap:[3,false],cat:[1,false,'special'],
-    star:[2,true],combo:[2,true],perfect:[2,true]
+    star:[2,true],combo:[2,true],perfect:[2,true],bat:[1,false,'special'],dragon:[1,false,'special'],mission:[2,true]
   };
   let timer=0,kind='welcome',lastStudyMessage=0,studyTime=0,lastActivity=Date.now(),idleShown=false,streak=0,taps=0,lastTap=-Infinity;
   const cursors={};const rotating=(type,list)=>list[(cursors[type]=(cursors[type]??-1)+1)%list.length];
@@ -83,31 +86,35 @@
   function syncOutfit(){
     if(!allowed(selected))equip('classic');
     const o=activeOutfit();popup.dataset.outfit=o.id;popup.querySelector('.nyx-accessory').textContent=o.mark;
-    look.style.backgroundPosition=(outfits.indexOf(o)*20)+'% 50%';
+    look.style.backgroundPosition=(outfits.indexOf(o)*100/7)+'% 50%';
   }
-  function hide(){clearTimeout(timer);popup.hidden=true;dance.removeAttribute('src');dance.hidden=true;pose.hidden=false;look.hidden=true}
+  function hide(){artEpoch++;clearTimeout(timer);popup.hidden=true;dance.removeAttribute('src');dance.hidden=true;pose.hidden=false;look.hidden=true}
   function refresh(){toggle.setAttribute('aria-pressed',String(enabled));toggle.setAttribute('aria-label',enabled?'Desativar mascote Nyx':'Ativar mascote Nyx');toggle.textContent=enabled?'♡':'♧';summon.disabled=!enabled}
   function art(){
     const [frame,animated,special]=style[kind];syncOutfit();
-    const costume=activeOutfit().id!=='classic'&&!special;
-    const play=animated&&!motion.matches&&!costume;
+    const epoch=++artEpoch,pet=['cat','bat','dragon'].includes(kind);
+    const costume=!special||pet,play=animated&&!still()&&!pet;
     pose.classList.toggle('nyx-special-pose',!!special);pose.style.backgroundPosition=(frame*100/(special?2:3))+'% 50%';
-    pose.hidden=play||costume||kind==='cat';look.hidden=!costume&&kind!=='cat';dance.hidden=!play;
-    if(kind==='cat'){look.hidden=false;look.style.backgroundPosition='100% 50%'}
-    if(play){if(!dance.getAttribute('src'))dance.src=gifUrl}else dance.removeAttribute('src');
+    pose.hidden=costume;look.hidden=!costume;dance.hidden=true;dance.removeAttribute('src');
+    if(pet)look.style.backgroundPosition=(petFrame*100/7)+'% 50%';
+    if(play){
+      const i=outfits.indexOf(activeOutfit());
+      if(window.nyxMotion)window.nyxMotion.get(i).then(url=>{if(epoch!==artEpoch||popup.hidden||still())return;if(!url&&i!==0)return;dance.src=url||gifUrl;dance.hidden=false;look.hidden=true;pose.hidden=true}).catch(()=>{});
+      else if(i===0){dance.src=gifUrl;dance.hidden=false;look.hidden=true;pose.hidden=true}
+    }
   }
-  dance.addEventListener('error',()=>{dance.hidden=true;pose.hidden=false});
+  dance.addEventListener('error',()=>{dance.hidden=true;look.hidden=false;pose.hidden=true});
   function show(type,detail){
     if(!enabled||document.hidden||!style[type])return false;
     clearTimeout(timer);kind=type;popup.dataset.kind=type;
     const count=['combo','perfect'].includes(type)?Number(detail):0;
     comboLabel.hidden=!count;comboLabel.textContent=count?'×'+count:'';
     const message=type==='level'?'LEVEL UP! Nível '+detail+' conquistado! 💜':context(type)||rotating(type,phrases[type]);
-    popup.hidden=false;msg.textContent=message;art();
+    popup.hidden=false;msg.textContent=message;art();if(['correct','combo','perfect','level','victory','mission'].includes(type))window.academySoul?.sound(type);
     timer=setTimeout(hide,['level','victory','sleep','perfect','star'].includes(type)?6500:4500);
     return true;
   }
-  function navigate(){hide();studyTime=0;lastActivity=Date.now();idleShown=false;syncOutfit();if(page==='module'){if(tab==='lesson'){lastStudyMessage=Date.now();show('study')}else if(tab==='lab')show('lab');else if(tab==='quiz')show('exam')}}
+  function navigate(){hide();studyTime=0;lastActivity=Date.now();idleShown=false;syncOutfit();if(window.academySoul?.settings().auto===false)return;if(page==='module'){if(tab==='lesson'){lastStudyMessage=Date.now();show('study')}else if(tab==='lab')show('lab');else if(tab==='quiz')show('exam')}}
   function newQuiz(){streak=0}
   function answer(ok){
     if(page!=='module'||tab!=='quiz'||!quiz||quiz.final||quiz.finished)return;
@@ -131,12 +138,12 @@
   function activity(e){const wasIdle=idleShown;idleShown=false;lastActivity=Date.now();if(wasIdle&&kind==='sleep'&&!popup.hidden&&!face.contains(e.target))hide()}
   for(const event of ['pointerdown','keydown','scroll'])document.addEventListener(event,activity,{passive:true,capture:true});
   document.addEventListener('click',e=>{if(e.target.closest('a.video'))show('video')});
-  setInterval(()=>{if(!enabled||document.hidden||inExam()){studyTime=0;return}const idle=Date.now()-lastActivity;if(idle>=120000){studyTime=0;if(!idleShown&&popup.hidden){idleShown=true;show('sleep')}return}if(page!=='module'||tab!=='lesson'||idle>75000){studyTime=0;return}studyTime+=5;if(studyTime>=60&&Date.now()-lastStudyMessage>=90000&&popup.hidden){studyTime=0;lastStudyMessage=Date.now();show('focus')}},5000);
+  setInterval(()=>{if(!enabled||document.hidden||inExam()||window.academySoul?.settings().auto===false){studyTime=0;return}const idle=Date.now()-lastActivity;if(idle>=120000){studyTime=0;if(!idleShown&&popup.hidden){idleShown=true;show('sleep')}return}if(page!=='module'||tab!=='lesson'||idle>75000){studyTime=0;return}studyTime+=5;if(studyTime>=60&&Date.now()-lastStudyMessage>=90000&&popup.hidden){studyTime=0;lastStudyMessage=Date.now();show('focus')}},5000);
   function mountWardrobe(){
     syncOutfit();if(page!=='profile')return;
     let panel=document.getElementById('nyx-wardrobe');if(!panel){panel=document.createElement('section');panel.id='nyx-wardrobe';panel.className='panel';const target=document.querySelector('#view .metrics');if(target)target.after(panel);else document.querySelector('#view').append(panel)}
-    const equipped=activeOutfit(),catUnlocked=labs()>0;
-    panel.innerHTML='<div class="kicker">COMPANHEIRA DA JORNADA · ALFA 1.3</div><h2>✦ Coleção da Nyx</h2><p>Trajes cosméticos com ilustrações próprias. Não alteram XP nem respostas.</p><div class="nyx-wardrobe-grid">'+outfits.map((o,i)=>{const unlocked=allowed(o.id),chosen=equipped.id===o.id;return '<button type="button" class="nyx-outfit-card" data-nyx-outfit="'+o.id+'" data-outfit="'+o.id+'" aria-pressed="'+chosen+'" '+(!unlocked?'disabled':'')+'><span class="nyx-card-art" style="background-position:'+(i*20)+'% 50%"><span class="nyx-card-mark">'+o.mark+'</span></span><strong>'+o.name+'</strong><span>'+o.desc+'</span><span>'+ (chosen?'Equipado':unlocked?'Disponível':'Nível '+o.lvl+' · bloqueado')+'</span></button>'}).join('')+'</div><h3>Expressões</h3><div class="labcontrols"><button type="button" data-nyx-preview="teacher">Professora</button><button type="button" data-nyx-preview="witch">Bruxinha</button><button type="button" data-nyx-preview="sleep">Descanso</button><button type="button" data-nyx-preview="correct">Dancinha</button></div><div class="nyx-bestiary"><div class="kicker">BESTIÁRIO · COMPANHEIROS 01</div><h3>Byte, o gatinho da biblioteca</h3><div class="nyx-pet-row"><span class="nyx-pet-art '+(catUnlocked?'':'locked')+'" aria-hidden="true"></span><div><p>'+(catUnlocked?'Um familiar preto que adora dormir perto de livros e teclados.':'Conclui o primeiro laboratório para conhecer Byte.')+'</p><button type="button" data-nyx-pet="byte" '+(!catUnlocked?'disabled':'')+'>Fazer carinho 🐾</button></div></div><p class="labnote">Descobertas: '+(secrets.has('star')?'✦ Estrela secreta':'◇ Segredo oculto')+' · '+(catUnlocked&&secrets.has('cat')?'♡ Amigo de Byte':'◇ Amizade por descobrir')+'</p></div><p class="labnote" id="nyx-wardrobe-note" role="status"></p>';
+    const equipped=activeOutfit();
+    panel.innerHTML='<div class="kicker">COMPANHEIRA DA JORNADA · ALFA 1.4</div><h2>✦ Coleção da Nyx</h2><p>Trajes cosméticos com ilustrações próprias. Não alteram XP nem respostas.</p><div class="nyx-wardrobe-grid">'+outfits.map((o,i)=>{const unlocked=allowed(o.id),chosen=equipped.id===o.id;return '<button type="button" class="nyx-outfit-card" data-nyx-outfit="'+o.id+'" data-outfit="'+o.id+'" aria-pressed="'+chosen+'" '+(!unlocked?'disabled':'')+'><span class="nyx-card-art" style="background-position:'+(i*100/7)+'% 50%"><span class="nyx-card-mark">'+o.mark+'</span></span><strong>'+o.name+'</strong><span>'+o.desc+'</span><span>'+ (chosen?'Equipado':unlocked?'Disponível':'Nível '+o.lvl+' · bloqueado')+'</span></button>'}).join('')+'</div><h3>Expressões</h3><div class="labcontrols"><button type="button" data-nyx-preview="teacher">Professora</button><button type="button" data-nyx-preview="witch">Bruxinha</button><button type="button" data-nyx-preview="sleep">Descanso</button><button type="button" data-nyx-preview="correct">Dancinha</button></div><div class="nyx-bestiary"><div class="kicker">BESTIÁRIO · 03 FAMILIARES</div><h3>Companheiros da academia</h3><div class="nyx-pets-grid">'+pets.map(p=>'<article class="nyx-pet-card"><span class="nyx-pet-art '+(p.need()?'':'locked')+'" style="background-position:'+(p.frame*100/7)+'% 50%" aria-hidden="true"></span><div><strong>'+p.name+'</strong><p>'+ (p.need()?p.desc:p.lock)+'</p><button type="button" data-nyx-pet="'+p.id+'" '+(!p.need()?'disabled':'')+'>'+ (secrets.has(p.secret)&&p.need()?'Carinho ♡':'Conhecer 🐾')+'</button></div></article>').join('')+'</div><p class="labnote">Descobertas: '+(secrets.has('star')?'✦ Estrela secreta':'◇ Segredo oculto')+' · '+pets.filter(p=>p.need()&&secrets.has(p.secret)).length+'/3 amizades</p></div><p class="labnote" id="nyx-wardrobe-note" role="status"></p>';
   }
   document.addEventListener('click',e=>{
     if(page!=='profile')return;
@@ -145,10 +152,10 @@
     const preview=e.target.closest('[data-nyx-preview]');
     if(preview){if(!enabled){document.getElementById('nyx-wardrobe-note').textContent='Ativa a mascote no cabeçalho para experimentar.';return}show(preview.dataset.nyxPreview);return}
     const pet=e.target.closest('[data-nyx-pet]');
-    if(pet&&!pet.disabled&&labs()>0){discover('cat');mountWardrobe();document.querySelector('[data-nyx-pet]')?.focus();show('cat');document.getElementById('nyx-wardrobe-note').textContent='Byte recebeu carinho! Nenhum XP foi alterado.';}
+    if(pet&&!pet.disabled){const p=pets.find(p=>p.id===pet.dataset.nyxPet);if(!p||!p.need())return;discover(p.secret);petFrame=p.frame;mountWardrobe();document.querySelector('[data-nyx-pet="'+p.id+'"]')?.focus();show(p.secret);document.getElementById('nyx-wardrobe-note').textContent=p.name+' recebeu carinho! Nenhum XP foi alterado.';}
   });
-  window.academyMascot={show,navigate,mountWardrobe,newQuiz,answer,finish};
+  window.academyMascot={show,navigate,mountWardrobe,newQuiz,answer,finish,refreshMotion(){if(!popup.hidden)art()}};
   refresh();mountWardrobe();
   let seen=false;try{seen=sessionStorage.getItem('drakomanico-mascot-welcome')==='1'}catch{}
-  if(!seen&&enabled)setTimeout(()=>{if(page==='home'&&enabled&&!document.hidden&&popup.hidden){show('welcome');try{sessionStorage.setItem('drakomanico-mascot-welcome','1')}catch{}}},900);
+  if(!seen&&enabled)setTimeout(()=>{if(page==='home'&&enabled&&!document.hidden&&popup.hidden&&window.academySoul?.settings().auto!==false){show('welcome');try{sessionStorage.setItem('drakomanico-mascot-welcome','1')}catch{}}},900);
 })();

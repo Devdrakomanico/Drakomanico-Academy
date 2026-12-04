@@ -70,3 +70,33 @@
 @media(max-width:450px){#nyx-summon{font-size:11px;padding:4px}.nyx-card-art{width:82px;height:82px}.nyx-pet-art{flex-basis:72px;height:72px}}
 @media(prefers-reduced-motion:reduce){#mascot-popup .mascot-face{animation:none!important}}
 @media print{#nyx-summon{display:none!important}}
+
+/* Alfa 1.4 | arte anime e acessibilidade */
+.nyx-look,.nyx-card-art,.nyx-pet-art{background-image:url("nyx-anime.webp");background-size:800% 100%;background-repeat:no-repeat}
+.nyx-pet-art{display:block;background-position:calc(500% / 7) 50%;width:88px;height:88px;flex:0 0 88px}
+.nyx-pets-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.nyx-pet-card{display:flex;gap:10px;align-items:center;padding:12px;border:1px solid #493456;border-radius:12px;background:#160f20;min-width:0}
+.nyx-pet-card p{font-size:12px;margin:4px 0 8px}
+#mascot-popup[data-kind="cat"] .nyx-look{animation:nyx-purr .7s ease-in-out 3}
+#mascot-popup[data-kind="bat"] .nyx-look{animation:nyx-flight .85s ease-in-out 3}
+#mascot-popup[data-kind="dragon"] .nyx-look{animation:nyx-ember .85s ease-in-out 3}
+#mascot-popup[data-kind="mission"] .mascot-face{animation:mascot-hop .65s ease 2}
+@keyframes nyx-purr{50%{transform:scale(1.045) rotate(-3deg)}}
+@keyframes nyx-flight{50%{transform:translateY(-5px) rotate(5deg)}}
+@keyframes nyx-ember{50%{transform:scale(1.06);filter:brightness(1.25)}}
+.nyx-settings{display:grid;gap:12px}
+.nyx-setting{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #30233f}
+.nyx-setting input[type="checkbox"]{width:20px;height:20px;accent-color:#b77bf4;flex:none}
+.nyx-setting input[type="range"]{width:min(130px,45%);accent-color:#b77bf4}
+.soul-mission-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.soul-mission-card{display:flex;flex-direction:column;gap:10px;min-width:0}
+.soul-mission-card p{flex:1;margin:0}
+.soul-mission-card button{text-align:center}
+.soul-choices{display:grid;gap:10px;margin:16px 0}
+.soul-choices button{white-space:normal;text-align:left;line-height:1.5;min-height:44px}
+.soul-feedback{border-left:3px solid #b77bf4;padding:12px;background:#23172f;border-radius:6px;margin:12px 0}
+.soul-progress{font-size:12px;color:#d8b5f1}
+html[data-nyx-motion="off"] #mascot-popup,html[data-nyx-motion="off"] #mascot-popup *,html[data-nyx-motion="off"] .enter,html[data-nyx-motion="off"] .orbit,html[data-nyx-motion="off"] .rune{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){#mascot-popup,#mascot-popup *,.enter,.orbit,.rune{animation:none!important;transition:none!important}}
+@media(max-width:520px){.nyx-pet-card{padding:9px}.nyx-pets-grid,.soul-mission-list{grid-template-columns:1fr}.topstatus{flex-wrap:wrap;justify-content:flex-end;gap:5px}.crumb{overflow-wrap:anywhere}.nyx-setting{flex-wrap:wrap}}
+@media print{#soul-settings,#soul-mission-summary{display:none!important}}
