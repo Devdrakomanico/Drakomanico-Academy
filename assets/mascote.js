@@ -1,4 +1,4 @@
-/* Nyx 1.9 | portais e orientação contextual */
+/* Nyx 2.0 | mentoria da ascensão */
 (() => {
   'use strict';
   const host=document.querySelector('.topstatus');
@@ -42,6 +42,7 @@
   const face=popup.querySelector('.mascot-face'),pose=popup.querySelector('.mascot-pose'),dance=popup.querySelector('.mascot-dance'),look=popup.querySelector('.nyx-look'),msg=popup.querySelector('.mascot-message'),comboLabel=popup.querySelector('.nyx-combo');
   const gifUrl=new URL('mascote-gotica.gif',document.currentScript.src).href;
   const phrases={
+    ascension:['Cada habilidade conquistada é uma ferramenta nova. Escolhe teu próximo objetivo! 💜','Um portfólio vale mais quando explica decisões e mostra evidências.'],
     portal:['Novo portal! Escolhe uma missão e avança no teu ritmo.','A academia está aberta para explorar. 💜'],
     guide:['No grimório, procura um conceito ou salva um favorito.','A biblioteca fica aberta mesmo sem concluir os módulos.'],
     studio:['No estúdio, experimenta primeiro e compara os resultados.','Uma pequena prática vale mais que um teste inventado.'],
@@ -72,7 +73,7 @@
     perfect:['Cinco acertos seguidos! Dança arcana desbloqueada nesta tentativa!']
   };
   const style={
-    portal:[3,false],guide:[0,false,'special'],studio:[0,false,'special'],council:[2,false,'special'],office:[0,false,'special'],welcome:[3,false],study:[0,true],focus:[0,false,'special'],video:[0,false,'special'],lab:[0,false,'special'],
+    ascension:[0,false,'special'],portal:[3,false],guide:[0,false,'special'],studio:[0,false,'special'],council:[2,false,'special'],office:[0,false,'special'],welcome:[3,false],study:[0,true],focus:[0,false,'special'],video:[0,false,'special'],lab:[0,false,'special'],
     correct:[2,true],wrong:[1,false],exam:[2,false,'special'],passed:[2,true],labDone:[2,true],
     retry:[1,false],level:[2,true],victory:[2,true],teacher:[0,false,'special'],witch:[2,false,'special'],
     sleep:[1,false,'special'],wake:[3,false],outfit:[3,false],tap:[3,false],cat:[1,false,'special'],
@@ -119,7 +120,7 @@
     timer=setTimeout(hide,['level','victory','sleep','perfect','star'].includes(type)?6500:4500);
     return true;
   }
-  const pageGreetings={fundamentals:'portal',company:'office',office:'office',missions:'office',games:'portal',studio:'studio',agents:'council',grimoire:'guide'};
+  const pageGreetings={fundamentals:'portal',company:'office',office:'office',missions:'office',games:'portal',studio:'studio',agents:'council',grimoire:'guide',ascension:'ascension'};
   let lastGreeting='',lastGreetingAt=0;
   function navigate(){hide();studyTime=0;lastActivity=Date.now();idleShown=false;syncOutfit();if(window.academySoul?.settings().auto===false)return;if(page==='module'){if(tab==='lesson'){lastStudyMessage=Date.now();show('study')}else if(tab==='lab')show('lab');else if(tab==='quiz')show('exam')}else if(pageGreetings[page]){const now=Date.now();if(lastGreeting!==page||now-lastGreetingAt>30000){lastGreeting=page;lastGreetingAt=now;show(pageGreetings[page])}}}
   function newQuiz(){streak=0}

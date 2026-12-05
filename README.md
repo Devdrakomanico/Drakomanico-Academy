@@ -8,3 +8,6 @@ Preparado para servir da raiz: Settings > Pages > Build and deployment > Deploy 
 Progresso salvo no localStorage do navegador, sem conta ou sincronização. Exporte o JSON no perfil antes de mudar de computador, navegador ou de file:// para GitHub Pages; origens diferentes não compartilham armazenamento. Não inclua segredos em rascunhos ou backups. Agentes, missões e benchmarks são simulações.
 ## Validação
 Veja docs/ALFA-1.9.md e tests/smoke-browser.py. A suíte usa Python Playwright e Chromium, precisa ser executada em ambiente com o repositório completo. Não confunda teste simulado com teste real.
+
+## Alfa 2.0
+Mapa de ascensão, três especializações, campanhas, projetos de portfólio autoavaliados e certificados simbólicos. Ver [notas da Alfa 2.0](docs/ALFA-2.0.md). Progresso anterior preservado, novas etapas sem alterar XP original.
