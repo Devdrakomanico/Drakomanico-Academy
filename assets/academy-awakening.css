@@ -1,6 +1,6 @@
 /* Alfa 1.9 | camada visual, sem dependências remotas */
-:root{--bg:#0c0914;--panel:#171023;--panel2:#211632;--line:#3d2a52;--ink:#f5effb;--muted:#c1b2d0;--accent:#d3b0ff;--purple:#925be3;--portal-accent:#bd94f4;--portal-rgb:189,148,244}
-body{background:radial-gradient(ellipse at 80% 0,#302047 0,transparent 42%),linear-gradient(145deg,#100b19,#0b0912 65%);background-attachment:fixed}
+:root{background:#0b0912;--bg:#0c0914;--panel:#171023;--panel2:#211632;--line:#3d2a52;--ink:#f5effb;--muted:#c1b2d0;--accent:#d3b0ff;--purple:#925be3;--portal-accent:#bd94f4;--portal-rgb:189,148,244}
+body{background:radial-gradient(ellipse at 80% 0,#302047 0,transparent 42%),linear-gradient(145deg,#100b19,#0b0912 65%);background-attachment:scroll}
 .layout{max-width:1600px;grid-template-columns:256px minmax(0,1fr)}
 .sidebar{background:linear-gradient(175deg,#1c132b,#100b19 65%);border-color:#49345f}
 .brand{padding:8px 4px 18px;border-bottom:1px solid #463157;margin-bottom:18px}.brand strong{font-size:14px;letter-spacing:1.5px}.brand span{color:#c3add9}

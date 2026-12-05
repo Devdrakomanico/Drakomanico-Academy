@@ -13,8 +13,8 @@ function syncDrawer(focus=false){
  else{sidebar.inert=media.matches;if(focus)toggle.focus()}
 }
 function closeDrawer(focus=true){sidebar.classList.remove('open');syncDrawer(focus)}
-function apply(){viewEl.dataset.theme=theme(page);syncDrawer(false);for(const b of sidebar.querySelectorAll('button')){if(b.classList.contains('active'))b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}}
-toggle.addEventListener('click',()=>queueMicrotask(()=>syncDrawer(true)));
+function apply(){const wasOpen=!backdrop.hidden;viewEl.dataset.theme=theme(page);syncDrawer(false);const active=[...sidebar.querySelectorAll('button.active')].at(-1);for(const b of sidebar.querySelectorAll('button')){if(b===active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}if(wasOpen&&backdrop.hidden)viewEl.focus({preventScroll:true})}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b===toggle)syncDrawer(true);else if(b?.id==='academy-search'&&page==='grimoire')document.getElementById('grim-query')?.focus()});
 backdrop.addEventListener('click',()=>closeDrawer());
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&media.matches&&sidebar.classList.contains('open')){e.preventDefault();closeDrawer();return}
@@ -23,7 +23,7 @@ document.addEventListener('keydown',e=>{
   e.preventDefault();navigate('grimoire');if(page==='grimoire')document.getElementById('grim-query')?.focus();
  }
 });
-document.getElementById('academy-search')?.addEventListener('click',()=>queueMicrotask(()=>{if(page==='grimoire')document.getElementById('grim-query')?.focus()}));
+
 media.addEventListener?.('change',()=>syncDrawer(false));
 window.academyAwakening={apply,theme,closeDrawer};apply();
 })();
