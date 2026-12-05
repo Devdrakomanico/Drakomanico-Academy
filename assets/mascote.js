@@ -1,4 +1,4 @@
-/* Nyx 1.4 | anime, familiares e preferências */
+/* Nyx 1.9 | portais e orientação contextual */
 (() => {
   'use strict';
   const host=document.querySelector('.topstatus');
@@ -42,6 +42,11 @@
   const face=popup.querySelector('.mascot-face'),pose=popup.querySelector('.mascot-pose'),dance=popup.querySelector('.mascot-dance'),look=popup.querySelector('.nyx-look'),msg=popup.querySelector('.mascot-message'),comboLabel=popup.querySelector('.nyx-combo');
   const gifUrl=new URL('mascote-gotica.gif',document.currentScript.src).href;
   const phrases={
+    portal:['Novo portal! Escolhe uma missão e avança no teu ritmo.','A academia está aberta para explorar. 💜'],
+    guide:['No grimório, procura um conceito ou salva um favorito.','A biblioteca fica aberta mesmo sem concluir os módulos.'],
+    studio:['No estúdio, experimenta primeiro e compara os resultados.','Uma pequena prática vale mais que um teste inventado.'],
+    council:['Escolhe agentes pelo trabalho, não apenas pela velocidade.','Revisa as evidências antes de aceitar uma entrega.'],
+    office:['Na empresa virtual, homologação vem antes de produção.','Um rollback bem planejado também faz parte do trabalho.'],
     welcome:['Boas-vindas! Minha biblioteca é meio assombrada, mas os bugs são piores.','Bora desbloquear conhecimento? 💜'],
     study:['Você está estudando! Que bom! 💜','Um conceito de cada vez.'],
     focus:['Uma anotação curta ajuda a lembrar amanhã.','Explica o conceito com tuas próprias palavras.'],
@@ -67,7 +72,7 @@
     perfect:['Cinco acertos seguidos! Dança arcana desbloqueada nesta tentativa!']
   };
   const style={
-    welcome:[3,false],study:[0,true],focus:[0,false,'special'],video:[0,false,'special'],lab:[0,false,'special'],
+    portal:[3,false],guide:[0,false,'special'],studio:[0,false,'special'],council:[2,false,'special'],office:[0,false,'special'],welcome:[3,false],study:[0,true],focus:[0,false,'special'],video:[0,false,'special'],lab:[0,false,'special'],
     correct:[2,true],wrong:[1,false],exam:[2,false,'special'],passed:[2,true],labDone:[2,true],
     retry:[1,false],level:[2,true],victory:[2,true],teacher:[0,false,'special'],witch:[2,false,'special'],
     sleep:[1,false,'special'],wake:[3,false],outfit:[3,false],tap:[3,false],cat:[1,false,'special'],
@@ -114,7 +119,9 @@
     timer=setTimeout(hide,['level','victory','sleep','perfect','star'].includes(type)?6500:4500);
     return true;
   }
-  function navigate(){hide();studyTime=0;lastActivity=Date.now();idleShown=false;syncOutfit();if(window.academySoul?.settings().auto===false)return;if(page==='module'){if(tab==='lesson'){lastStudyMessage=Date.now();show('study')}else if(tab==='lab')show('lab');else if(tab==='quiz')show('exam')}}
+  const pageGreetings={fundamentals:'portal',company:'office',office:'office',missions:'office',games:'portal',studio:'studio',agents:'council',grimoire:'guide'};
+  let lastGreeting='',lastGreetingAt=0;
+  function navigate(){hide();studyTime=0;lastActivity=Date.now();idleShown=false;syncOutfit();if(window.academySoul?.settings().auto===false)return;if(page==='module'){if(tab==='lesson'){lastStudyMessage=Date.now();show('study')}else if(tab==='lab')show('lab');else if(tab==='quiz')show('exam')}else if(pageGreetings[page]){const now=Date.now();if(lastGreeting!==page||now-lastGreetingAt>30000){lastGreeting=page;lastGreetingAt=now;show(pageGreetings[page])}}}
   function newQuiz(){streak=0}
   function answer(ok){
     if(page!=='module'||tab!=='quiz'||!quiz||quiz.final||quiz.finished)return;
@@ -128,14 +135,14 @@
     const now=Date.now();if(now-lastTap<650)return;lastTap=now;
     if(++taps===7&&discover('star')){show('star');return}
     if(!popup.hidden&&kind==='sleep'){show('wake');return}
-    show('tap');
+    show(pageGreetings[page]&&taps%2===0?pageGreetings[page]:'tap');
   }
   toggle.addEventListener('click',()=>{enabled=!enabled;put(pref,enabled?'1':'0');refresh();if(!enabled)hide();else show(inExam()?'exam':'welcome')});
   summon.addEventListener('click',interact);face.addEventListener('click',interact);
   popup.querySelector('.mascot-close').addEventListener('click',()=>{hide();summon.focus()});
   motion.addEventListener?.('change',()=>{if(!popup.hidden)art()});
   document.addEventListener('visibilitychange',()=>{studyTime=0;lastActivity=Date.now();idleShown=false;if(document.hidden)hide()});
-  function activity(e){const wasIdle=idleShown;idleShown=false;lastActivity=Date.now();if(wasIdle&&kind==='sleep'&&!popup.hidden&&!face.contains(e.target))hide()}
+  function activity(e){const wasIdle=idleShown;idleShown=false;lastActivity=Date.now();if(wasIdle&&kind==='sleep'&&!popup.hidden&&!face.contains(e.target)&&!summon.contains(e.target))hide()}
   for(const event of ['pointerdown','keydown','scroll'])document.addEventListener(event,activity,{passive:true,capture:true});
   document.addEventListener('click',e=>{if(e.target.closest('a.video'))show('video')});
   setInterval(()=>{if(!enabled||document.hidden||inExam()||window.academySoul?.settings().auto===false){studyTime=0;return}const idle=Date.now()-lastActivity;if(idle>=120000){studyTime=0;if(!idleShown&&popup.hidden){idleShown=true;show('sleep')}return}if(page!=='module'||tab!=='lesson'||idle>75000){studyTime=0;return}studyTime+=5;if(studyTime>=60&&Date.now()-lastStudyMessage>=90000&&popup.hidden){studyTime=0;lastStudyMessage=Date.now();show('focus')}},5000);
@@ -143,7 +150,7 @@
     syncOutfit();if(page!=='profile')return;
     let panel=document.getElementById('nyx-wardrobe');if(!panel){panel=document.createElement('section');panel.id='nyx-wardrobe';panel.className='panel';const target=document.querySelector('#view .metrics');if(target)target.after(panel);else document.querySelector('#view').append(panel)}
     const equipped=activeOutfit();
-    panel.innerHTML='<div class="kicker">COMPANHEIRA DA JORNADA · ALFA 1.4</div><h2>✦ Coleção da Nyx</h2><p>Trajes cosméticos com ilustrações próprias. Não alteram XP nem respostas.</p><div class="nyx-wardrobe-grid">'+outfits.map((o,i)=>{const unlocked=allowed(o.id),chosen=equipped.id===o.id;return '<button type="button" class="nyx-outfit-card" data-nyx-outfit="'+o.id+'" data-outfit="'+o.id+'" aria-pressed="'+chosen+'" '+(!unlocked?'disabled':'')+'><span class="nyx-card-art" style="background-position:'+(i*100/7)+'% 50%"><span class="nyx-card-mark">'+o.mark+'</span></span><strong>'+o.name+'</strong><span>'+o.desc+'</span><span>'+ (chosen?'Equipado':unlocked?'Disponível':'Nível '+o.lvl+' · bloqueado')+'</span></button>'}).join('')+'</div><h3>Expressões</h3><div class="labcontrols"><button type="button" data-nyx-preview="teacher">Professora</button><button type="button" data-nyx-preview="witch">Bruxinha</button><button type="button" data-nyx-preview="sleep">Descanso</button><button type="button" data-nyx-preview="correct">Dancinha</button></div><div class="nyx-bestiary"><div class="kicker">BESTIÁRIO · 03 FAMILIARES</div><h3>Companheiros da academia</h3><div class="nyx-pets-grid">'+pets.map(p=>'<article class="nyx-pet-card"><span class="nyx-pet-art '+(p.need()?'':'locked')+'" style="background-position:'+(p.frame*100/7)+'% 50%" aria-hidden="true"></span><div><strong>'+p.name+'</strong><p>'+ (p.need()?p.desc:p.lock)+'</p><button type="button" data-nyx-pet="'+p.id+'" '+(!p.need()?'disabled':'')+'>'+ (secrets.has(p.secret)&&p.need()?'Carinho ♡':'Conhecer 🐾')+'</button></div></article>').join('')+'</div><p class="labnote">Descobertas: '+(secrets.has('star')?'✦ Estrela secreta':'◇ Segredo oculto')+' · '+pets.filter(p=>p.need()&&secrets.has(p.secret)).length+'/3 amizades</p></div><p class="labnote" id="nyx-wardrobe-note" role="status"></p>';
+    panel.innerHTML='<div class="kicker">COMPANHEIRA DA JORNADA · ALFA 1.9</div><h2>✦ Coleção da Nyx</h2><p>Trajes cosméticos com ilustrações próprias. Não alteram XP nem respostas.</p><div class="nyx-wardrobe-grid">'+outfits.map((o,i)=>{const unlocked=allowed(o.id),chosen=equipped.id===o.id;return '<button type="button" class="nyx-outfit-card" data-nyx-outfit="'+o.id+'" data-outfit="'+o.id+'" aria-pressed="'+chosen+'" '+(!unlocked?'disabled':'')+'><span class="nyx-card-art" style="background-position:'+(i*100/7)+'% 50%"><span class="nyx-card-mark">'+o.mark+'</span></span><strong>'+o.name+'</strong><span>'+o.desc+'</span><span>'+ (chosen?'Equipado':unlocked?'Disponível':'Nível '+o.lvl+' · bloqueado')+'</span></button>'}).join('')+'</div><h3>Expressões</h3><div class="labcontrols"><button type="button" data-nyx-preview="teacher">Professora</button><button type="button" data-nyx-preview="witch">Bruxinha</button><button type="button" data-nyx-preview="sleep">Descanso</button><button type="button" data-nyx-preview="correct">Dancinha</button></div><div class="nyx-bestiary"><div class="kicker">BESTIÁRIO · 03 FAMILIARES</div><h3>Companheiros da academia</h3><div class="nyx-pets-grid">'+pets.map(p=>'<article class="nyx-pet-card"><span class="nyx-pet-art '+(p.need()?'':'locked')+'" style="background-position:'+(p.frame*100/7)+'% 50%" aria-hidden="true"></span><div><strong>'+p.name+'</strong><p>'+ (p.need()?p.desc:p.lock)+'</p><button type="button" data-nyx-pet="'+p.id+'" '+(!p.need()?'disabled':'')+'>'+ (secrets.has(p.secret)&&p.need()?'Carinho ♡':'Conhecer 🐾')+'</button></div></article>').join('')+'</div><p class="labnote">Descobertas: '+(secrets.has('star')?'✦ Estrela secreta':'◇ Segredo oculto')+' · '+pets.filter(p=>p.need()&&secrets.has(p.secret)).length+'/3 amizades</p></div><p class="labnote" id="nyx-wardrobe-note" role="status"></p>';
   }
   document.addEventListener('click',e=>{
     if(page!=='profile')return;

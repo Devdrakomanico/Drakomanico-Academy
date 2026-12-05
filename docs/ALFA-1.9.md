@@ -1,0 +1,6 @@
+# Alfa 1.9 — O despertar da academia
+- Home com portal arcano em SVG, órbitas CSS, três brasões e atalhos às oficinas. Quatro retratos próprios em SVG vetorial (Nox, Nyx, Lumen e Atlas), não arte anime raster redesenhada. Temas por trilha, navegação móvel com backdrop, Escape, foco e atalho de pesquisa.
+- Nyx com cinco grupos novos de diálogo e animações CSS; usa os GIFs/poses anteriores. Respeita desativação, movimento reduzido e mensagens automáticas. Sem alterações de pontuação.
+- Auditoria: 18 assets anteriores inventariados. CSS principal extraído sem mudança de conteúdo para academy-base.css; camada visual separada. Referências históricas de nyx-trajes.svg e cópia inline de atlas (fallback de GIF local) preservadas; nenhum asset excluído. Sem alegação de redução de bytes ou desempenho medido.
+- Preparação Pages: .nojekyll, favicon, README, caminhos relativos; sem ativar configuração de publicação. Progresso file:// não migra sozinho para HTTPS.
+- Suíte de homologação Chromium em tests/smoke-browser.py para 1440, 768, 390 e 320 px. Executar com Python Playwright/Chromium; teste de navegador integral depende da disponibilidade do repositório no ambiente. Nenhuma publicação automática.

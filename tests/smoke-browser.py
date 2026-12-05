@@ -1,0 +1,50 @@
+"""Smoke tests reais via Chromium, em servidor local. Instalar playwright e Chromium antes."""
+from pathlib import Path
+from threading import Thread
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from functools import partial
+from playwright.sync_api import sync_playwright
+import os
+
+root = Path(__file__).resolve().parents[1]
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(root)))
+Thread(target=server.serve_forever, daemon=True).start()
+url = f"http://127.0.0.1:{server.server_port}/"
+try:
+    with sync_playwright() as p:
+        executable = os.environ.get("CHROMIUM_PATH")
+        browser = p.chromium.launch(**({"executable_path": executable} if executable else {}))
+        for width, height in [(1440, 900), (768, 1024), (390, 844), (320, 800)]:
+            page = browser.new_page(viewport={"width": width, "height": height}, reduced_motion="reduce")
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.goto(url)
+            page.locator("#view h1").wait_for()
+            assert "trilha" in page.locator("#view h1").inner_text().lower()
+            def fit():
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (width, page.locator("#crumb").inner_text())
+            fit()
+            page.locator("#academy-search").click()
+            page.locator("#grim-query").fill("hitbox")
+            assert page.locator("#grim-results").get_by_text("Hitbox / hurtbox", exact=True).count() == 1
+            fit()
+            page.locator("#view [data-go=home]").click()
+            page.locator("#view [data-go=agents]").click()
+            assert page.locator(".agent-portrait").count() == 4
+            page.locator(".agent-portrait").last.scroll_into_view_if_needed()
+            page.wait_for_function("Array.from(document.querySelectorAll('.agent-portrait')).every(i=>i.complete&&i.naturalWidth>0)")
+            fit()
+            page.locator("#view [data-go=studio]").click()
+            assert page.locator("[data-studio-tab]").count() == 6
+            fit()
+            if width <= 760:
+                page.locator("#mobiletoggle").click()
+                assert page.locator("#sidebar").evaluate("e=>e.classList.contains('open')")
+                page.keyboard.press("Escape")
+                assert page.locator("#mobiletoggle").get_attribute("aria-expanded") == "false"
+            assert not errors, errors
+            page.close()
+            print(f"OK Chromium {width}x{height}")
+        browser.close()
+finally:
+    server.shutdown()
