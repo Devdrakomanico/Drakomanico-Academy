@@ -24,6 +24,24 @@ try:
             def fit():
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (width, page.locator("#crumb").inner_text())
             fit()
+            # Alfa 2.0: empty progress, draft, navigation and campaign gates.
+            page.locator('#view [data-go="ascension"]').click()
+            assert page.locator("#view h1").inner_text().endswith("Mapa da ascensão")
+            assert page.locator(".asc-node").count() == 12
+            assert "0/24 etapas" in page.locator(".asc-banner").inner_text()
+            fit()
+            page.locator('[data-asc-tab="campaign"]').click()
+            assert page.locator("#view").get_by_text("Conquista primeiro:", exact=False).count() == 1
+            page.locator('[data-asc-tab="portfolio"]').click()
+            page.locator('[data-asc-field="name"]').fill("Protótipo de teste")
+            page.locator('[data-asc-act="save"]').click()
+            assert page.locator("#asc-note").get_by_text("Rascunho salvo localmente.").count() == 1
+            page.locator('[data-asc-act="submit"]').click()
+            assert "Conclui a árvore" in page.locator("#asc-note").inner_text()
+            page.locator('[data-asc-tab="titles"]').click()
+            assert page.locator("[data-asc-cert]:disabled").count() == 3
+            fit()
+            page.locator('#view [data-go="home"]').click()
             page.locator("#academy-search").click()
             page.locator("#grim-query").fill("hitbox")
             assert page.locator("#grim-results").get_by_text("Hitbox / hurtbox", exact=True).count() == 1
