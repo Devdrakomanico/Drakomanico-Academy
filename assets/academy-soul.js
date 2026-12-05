@@ -44,7 +44,7 @@
   function renderMissions(){
     const p=progress(),m=missions.find(x=>x.id===active),i=missions.indexOf(m),step=m?(p[m.id]||0):0;
     if(!m||!unlocked(i)){active=null;feedback=''}
-    view.innerHTML='<div class="pagehead"><div class="kicker">GUILDA DE DESENVOLVIMENTO · ALFA 1.4</div><h1>⚔ Missões práticas</h1><p>Simula uma entrega de software em seis missões guiadas. São exercícios de decisão, não execução em sistemas reais. O XP original não muda.</p></div><section class="panel"><h2>'+done()+'/6 missões concluídas</h2><div class="bar"><i style="width:'+(done()/6*100)+'%"></i></div><p class="soul-progress">Cada missão contém três decisões com feedback. O progresso é salvo e exportado junto da jornada.</p></section>'+
+    view.innerHTML='<div class="pagehead"><div class="kicker">TRILHA 02 · GUILDA DE DESENVOLVIMENTO</div><h1>⚔ Missões práticas</h1><button type="button" data-go="company">← Empresa virtual</button><p>Simula uma entrega de software em seis missões guiadas. São exercícios de decisão, não execução em sistemas reais. O XP original não muda.</p></div><section class="panel"><h2>'+done()+'/6 missões concluídas</h2><div class="bar"><i style="width:'+(done()/6*100)+'%"></i></div><p class="soul-progress">Cada missão contém três decisões com feedback. O progresso é salvo e exportado junto da jornada.</p></section>'+
       (active?'<section class="panel"><button type="button" data-soul-back>← Todas as missões</button><h2>'+m.title+'</h2><p>'+m.desc+'</p>'+ (feedback?'<div class="soul-feedback" role="status">'+feedback+'</div>':'')+(step>=m.steps.length?'<h3>✓ Missão concluída</h3><button type="button" class="primary" data-soul-back>Voltar à guilda</button>':'<div class="kicker">DECISÃO '+(step+1)+' / '+m.steps.length+'</div><h3>'+m.steps[step][0]+'</h3><div class="soul-choices">'+m.steps[step][1].map((v,n)=>'<button type="button" data-soul-choice="'+n+'">'+v+'</button>').join('')+'</div>')+'</section>':'<div class="soul-mission-list">'+missions.map((m,i)=>'<section class="panel soul-mission-card"><div class="kicker">'+(p[m.id]===m.steps.length?'✓ CONCLUÍDA':unlocked(i)?'DISPONÍVEL':'🔒 BLOQUEADA')+'</div><h3>'+m.title+'</h3><p>'+m.desc+'</p><span class="soul-progress">'+(p[m.id]||0)+'/3 decisões</span><button type="button" data-soul-mission="'+m.id+'" '+(!unlocked(i)?'disabled':'')+'>'+ (p[m.id]===m.steps.length?'Ver resultado':'Iniciar / continuar')+'</button></section>').join('')+'</div>');
   }
   function mount(){
@@ -63,6 +63,6 @@
   });
   document.addEventListener('change',e=>{const k=e.target.dataset.soulSetting;if(!k||!Object.hasOwn(prefs,k))return;set(k,k==='volume'?e.target.value:e.target.checked);if(k==='sound'&&prefs.sound)unlockAudio()});
   document.addEventListener('input',e=>{if(e.target.dataset.soulSetting==='volume'){set('volume',e.target.value);const o=document.getElementById('soul-volume');if(o)o.textContent=prefs.volume+'%'}});
-  window.academySoul={settings:()=>({...prefs}),sanitize,renderMissions,mount,sound,choose};
+  window.academySoul={settings:()=>({...prefs}),sanitize,renderMissions,mount,sound,choose,done};
   apply();mount();
 })();
