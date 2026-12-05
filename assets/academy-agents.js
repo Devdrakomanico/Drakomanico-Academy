@@ -45,18 +45,18 @@ const stages=[
 ['Preparar continuidade','A equipe vai trocar de chat.',['Registrar versão, tarefas, decisões, testes, riscos e próxima ação','Mandar somente “continua”','Apagar arquivos anteriores sem inventário'],0,'Um handoff curto e verificável sustenta a continuidade.'],
 ['Encerrar o desafio','O fluxo didático está validado. A publicação real exigiria permissão e testes reais.',['Forçar push e liberar o jogo','Registrar checkpoint fictício e plano de validação real','Inventar um SHA de produção'],1,'Concluir o exercício não autoriza publicação real.']
 ];
-const budget=6000, ids=tabs.map(x=>x[0]), limit=(v,n=4000)=>typeof v==='string'?v.slice(0,n):'', E=v=>esc(String(v)), get=id=>document.getElementById(id);
+const budget=6000, ids=tabs.map(x=>x[0]), E=v=>esc(String(v)), get=id=>document.getElementById(id);
 function sanitize(raw){
  const o={assigned:{},reviews:{},skillIds:[],context:false,handoff:false,campaign:0};
  if(!raw||typeof raw!=='object')return o;
  for(const t of tasks)if(raw.assigned?.[t.id]===t.role&&t.deps.every(id=>o.assigned[id]))o.assigned[t.id]=t.role;
- for(const r of reports){if(!o.assigned[r.id])continue;const v=raw.reviews?.[r.id];if(v==='accepted'||(v==='revision'&&r.fix))o.reviews[r.id]=v}
+ for(const r of reports){const t=tasks.find(x=>x.id===r.id);if(!o.assigned[r.id]||t.deps.some(d=>o.reviews[d]!=='accepted'))continue;const v=raw.reviews?.[r.id];if(v==='accepted'||(v==='revision'&&r.fix))o.reviews[r.id]=v}
  o.skillIds=skills.filter(s=>Array.isArray(raw.skillIds)&&raw.skillIds.includes(s.id)).map(s=>s.id);
  o.context=raw.context===true;o.handoff=raw.handoff===true&&tasks.every(t=>o.reviews[t.id]==='accepted');
  if(Number.isInteger(raw.campaign)&&raw.campaign>=0&&raw.campaign<=stages.length)o.campaign=raw.campaign;
  if(o.campaign>=2&&!tasks.every(t=>o.assigned[t.id]))o.campaign=1;
  if(o.campaign>=3&&!o.context)o.campaign=2;
- if(o.campaign>=5&&!tasks.every(t=>o.reviews[t.id]==='accepted'))o.campaign=4;
+ if(o.campaign>=4&&!tasks.every(t=>o.reviews[t.id]==='accepted'))o.campaign=3;
  if(o.campaign>=6&&!o.handoff)o.campaign=5;
  return o;
 }
@@ -64,11 +64,11 @@ const P=()=>sanitize(state.agents17);
 function saveP(p){state.agents17=sanitize(p);save()}
 function done(p=P()){return {dispatch:tasks.every(t=>p.assigned[t.id]),library:p.skillIds.length===skills.length,context:p.context,review:tasks.every(t=>p.reviews[t.id]==='accepted'),handoff:p.handoff,campaign:p.campaign===stages.length}}
 function count(){return Object.values(done()).filter(Boolean).length}
-let active='dispatch',selectedSkill=skills[0].id,selection={},msg='',handoffDraft='',preview={x:0,y:0,runes:[],won:false,moves:0};
+let active='dispatch',selectedSkill=skills[0].id,selection={},msg='',preview={x:0,y:0,runes:[],won:false,moves:0};
 const announce=(v)=>{msg=v;const n=get('agents-note');if(n)n.textContent=v};
 function refresh(previous,success){if(success&&count()>previous)window.academyMascot?.show('mission');render()}
 function assign(id,role){const p=P(),t=tasks.find(x=>x.id===id);if(!t||p.assigned[id]||!t.deps.every(d=>p.assigned[d])||role!==t.role)return false;p.assigned[id]=role;saveP(p);return true}
-function review(id,decision){const p=P(),r=reports.find(x=>x.id===id);if(!r||!p.assigned[id]||p.reviews[id]==='accepted'||!['approve','revise'].includes(decision))return false;const needs=!!r.fix&&p.reviews[id]!=='revision';if(needs&&decision==='revise'){p.reviews[id]='revision';saveP(p);return true}if(!needs&&decision==='approve'){p.reviews[id]='accepted';saveP(p);return true}return false}
+function review(id,decision){const p=P(),r=reports.find(x=>x.id===id);if(!r||!p.assigned[id]||tasks.find(t=>t.id===id).deps.some(d=>p.reviews[d]!=='accepted')||p.reviews[id]==='accepted'||!['approve','revise'].includes(decision))return false;const needs=!!r.fix&&p.reviews[id]!=='revision';if(needs&&decision==='revise'){p.reviews[id]='revision';saveP(p);return true}if(!needs&&decision==='approve'){p.reviews[id]='accepted';saveP(p);return true}return false}
 function skillText(s){return '---\nname: '+s.name+'\ndescription: '+JSON.stringify(s.desc)+'\n---\n# '+s.name+'\n\n## Fluxo\n'+s.steps.map((v,i)=>(i+1)+'. '+v).join('\n')+'\n\n## Limites\nTrabalhe somente no escopo autorizado. Não exponha segredos, apague arquivos ou publique sem aprovação. Não invente testes.\n\n## Referências sugeridas (criar se necessário)\n- '+s.refs+'\n'}
 function inspectSkill(id){const p=P();if(!skills.some(s=>s.id===id))return false;if(!p.skillIds.includes(id)){p.skillIds.push(id);saveP(p)}return true}
 function contextScore(selected){const chosen=contexts.filter(x=>selected[x[0]]===true),total=chosen.reduce((n,x)=>n+x[2],0),missing=contexts.filter(x=>x[3]&&!selected[x[0]]).map(x=>x[1]);return {total,missing,secret:selected.secrets===true,pass:total<=budget&&!missing.length&&selected.secrets!==true}}
@@ -99,7 +99,7 @@ async function copy(id){const e=get(id);if(!e)return;try{if(!navigator.clipboard
 document.addEventListener('change',e=>{if(page!=='agents'||active!=='context')return;const id=e.target.dataset.agentContext;if(contexts.some(x=>x[0]===id)){selection[id]=e.target.checked;updateContext()}});
 document.addEventListener('click',e=>{
  if(page!=='agents')return;const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset,prev=count();
- if(ids.includes(d.agentTab)){active=d.agentTab;msg='';render();return}
+ if(ids.includes(d.agentTab)){active=d.agentTab;msg='';render();document.querySelector('[data-agent-tab="'+active+'"]')?.focus();return}
  if(active==='dispatch'&&d.agentAssign){const role=get('agent-role-'+d.agentAssign)?.value,ok=assign(d.agentAssign,role);msg=ok?'✓ Delegação registrada.':'Escolhe a especialidade adequada e verifica dependências.';refresh(prev,ok);return}
  if(active==='library'&&skills.some(x=>x.id===d.agentSkill)){selectedSkill=d.agentSkill;msg='';render();return}
  if(active==='review'&&d.agentReview){const [id,choice]=d.agentReview.split(':'),r=reports.find(x=>x.id===id),t=tasks.find(x=>x.id===id);if(!r||!t||t.deps.some(k=>P().reviews[k]!=='accepted'))return;const ok=review(id,choice);msg=ok?(choice==='revise'?'Revisão solicitada. Avalia a nova entrega.':'✓ Aceite registrado.'):r.reason;refresh(prev,ok);return}
