@@ -8,7 +8,7 @@
 
 ![Versão: Alfa 2.0](https://img.shields.io/badge/Vers%C3%A3o-Alfa%202.0-69479b?style=flat-square) ![Stack: HTML · CSS · JS](https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-69479b?style=flat-square) ![Execução: Local](https://img.shields.io/badge/Execu%C3%A7%C3%A3o-Local-69479b?style=flat-square) ![Estado: Em desenvolvimento](https://img.shields.io/badge/Estado-Em%20desenvolvimento-69479b?style=flat-square)
 
-[Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico)
+[Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico) · [Instagram](https://www.instagram.com/drakomanico/)
 
 </div>
 
