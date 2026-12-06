@@ -1,5 +1,44 @@
-# Drakomanico Academy
-Academia gratuita de estudo local com três trilhas: fundamentos, empresa virtual e Game Dev + IA. Inclui o Estúdio, Central de agentes, Grimório e Nyx.
+<div align="center">
+
+<img src="assets/academy-emblem.svg" alt="Emblema da Academy" width="120" />
+
+# 🐉 DRAKOMANICO ACADEMY
+
+**Aprender tecnologia como uma jornada de evolução.**
+
+![Versão: Alfa 2.0](https://img.shields.io/badge/Vers%C3%A3o-Alfa%202.0-69479b?style=flat-square) ![Stack: HTML · CSS · JS](https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-69479b?style=flat-square) ![Execução: Local](https://img.shields.io/badge/Execu%C3%A7%C3%A3o-Local-69479b?style=flat-square) ![Estado: Em desenvolvimento](https://img.shields.io/badge/Estado-Em%20desenvolvimento-69479b?style=flat-square)
+
+[Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico)
+
+</div>
+
+---
+
+## Visão do projeto
+
+Uma academia de estudo gamificada que combina fundamentos de desenvolvimento, prática simulada e criação de jogos assistida por inteligência artificial. Nyx orienta a jornada, enquanto o progresso permanece no navegador.
+
+| Trilha | Foco |
+| :--- | :--- |
+| Fundamentos | Conceitos e ferramentas de desenvolvimento |
+| Empresa virtual | Prática simulada e colaboração |
+| Game Dev + IA | Prototipagem e desenvolvimento assistido |
+
+### Recursos da Alfa 2.0
+
+- Estúdio, central de agentes e Grimório.
+- Mapa de ascensão com três especializações, 12 habilidades e 24 etapas.
+- Campanhas, projetos de portfólio autoavaliados e certificados simbólicos.
+- Persistência local e exportação de progresso.
+
+### Engenharia e decisões de projeto
+
+HTML, CSS e JavaScript organizados em módulos de interface e comportamento; armazenamento local via localStorage; distribuição estática sem backend ou chave de API. A estrutura favorece execução local e publicação estática.
+
+**Limites atuais:** os agentes e as avaliações são simulações; não há certificação oficial, execução de código submetido ou sincronização entre dispositivos. A homologação integral em navegador real e a publicação via Pages ainda precisam de confirmação.
+
+### Guia rápido e documentação
+
 ## Executar
 Clone ou baixe o repositório inteiro, mantendo index.html e assets juntos. Abra index.html ou use um servidor estático local (por exemplo, python -m http.server 8000 na raiz). Nenhum backend ou chave de API é necessário.
 ## GitHub Pages
