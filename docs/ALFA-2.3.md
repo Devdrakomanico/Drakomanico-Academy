@@ -5,3 +5,5 @@
 - Plano de revisão Markdown prioriza temas com erros, depois lacunas de cobertura; seis prioridades, atalhos para treino e resumo. Treino temático não altera a nota dos simulados.
 - Estado exams21 preservado; novos campos opcionais. Nenhum PDF original publicado. Nyx mantém recursos anteriores; GIF exclusivo novo não incluído nesta etapa.
 - Homologação visual integral pendente.
+
+Validação: 70 verificações em DOM simulado, incluindo 30 temas, justificativas, histórico, diagnóstico, exportações, distribuição e cronômetro. Sem homologação visual integral.
