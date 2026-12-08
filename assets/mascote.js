@@ -81,7 +81,7 @@
   };
   let timer=0,kind='welcome',lastStudyMessage=0,studyTime=0,lastActivity=Date.now(),idleShown=false,streak=0,taps=0,lastTap=-Infinity;
   const cursors={};const rotating=(type,list)=>list[(cursors[type]=(cursors[type]??-1)+1)%list.length];
-  const inExam=()=>page==='final'||(page==='module'&&tab==='quiz');
+  const inExam=()=>page==='final'||(page==='module'&&tab==='quiz')||(page==='exams'&&window.academyExams?.inExam());
   function context(type){
     if(page==='module'&&!inExam()&&topics[current]){
       const [name,lesson,practice]=topics[current];
