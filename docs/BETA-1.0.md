@@ -21,3 +21,6 @@ Na inspeção anterior à Beta, a API do repositório indicou has_pages=false. O
 
 ## Critérios para encerrar a beta
 Execução real dos testes Chromium, correção de bloqueadores e feedback de uso por estudantes. A versão não alega homologação integral antecipadamente.
+
+## Validação realizada antes do checkpoint
+83 verificações estáticas e funcionais em ambiente simulado: sintaxe dos scripts, recursos referenciados pelo HTML, banco preservado, backup, inicialização com campos malformados, recuperação do armazenamento, expiração, revisão e batalha. Testes completos de navegador dependem da execução do workflow ou ambiente local com o repositório completo.
