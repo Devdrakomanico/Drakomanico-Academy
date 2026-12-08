@@ -6,7 +6,7 @@
 
 **Aprender tecnologia como uma jornada de evolução.**
 
-![Versão: Alfa 2.0](https://img.shields.io/badge/Vers%C3%A3o-Alfa%202.0-69479b?style=flat-square) ![Stack: HTML · CSS · JS](https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-69479b?style=flat-square) ![Execução: Local](https://img.shields.io/badge/Execu%C3%A7%C3%A3o-Local-69479b?style=flat-square) ![Estado: Em desenvolvimento](https://img.shields.io/badge/Estado-Em%20desenvolvimento-69479b?style=flat-square)
+![Versão: Beta 1.0](https://img.shields.io/badge/Vers%C3%A3o-Beta%201.0-69479b?style=flat-square) ![Stack: HTML · CSS · JS](https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-69479b?style=flat-square) ![Execução: Local](https://img.shields.io/badge/Execu%C3%A7%C3%A3o-Local-69479b?style=flat-square) ![Estado: Beta em validação](https://img.shields.io/badge/Estado-Beta%20em%20valida%C3%A7%C3%A3o-69479b?style=flat-square)
 
 [Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico) · [Instagram](https://www.instagram.com/drakomanico/)
 
@@ -50,3 +50,13 @@ Veja docs/ALFA-1.9.md e tests/smoke-browser.py. A suíte usa Python Playwright e
 
 ## Alfa 2.0
 Mapa de ascensão, três especializações, campanhas, projetos de portfólio autoavaliados e certificados simbólicos. Ver [notas da Alfa 2.0](docs/ALFA-2.0.md). Progresso anterior preservado, novas etapas sem alterar XP original.
+
+## Beta 1.0 | A chegada dos primeiros aventureiros
+
+**Beta para testes**, não versão final homologada. Arena com 180 questões autorais, seis aulas e 30 temas de Segurança da Informação, revisão rápida, folha de estudos, diagnóstico e simulados. Três trilhas e progresso anterior preservados.
+
+- [Guia dos primeiros estudantes](docs/BETA-1.0.md)
+- [Relatar um problema ou sugerir uma melhoria](https://github.com/Devdrakomanico/Drakomanico-Academy/issues/new?template=feedback-beta.md) (relatos públicos, sem dados pessoais)
+- [Testes no GitHub Actions](https://github.com/Devdrakomanico/Drakomanico-Academy/actions) (resultado depende da execução do workflow)
+
+Para testar localmente: `python -m http.server 8000` e abrir http://localhost:8000. Para homologar: `node tests/check-static.mjs`, `pip install playwright==1.51.0`, `python -m playwright install chromium`, `python tests/smoke-browser.py`.

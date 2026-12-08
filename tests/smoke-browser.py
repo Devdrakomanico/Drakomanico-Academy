@@ -24,6 +24,14 @@ try:
             def fit():
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (width, page.locator("#crumb").inner_text())
             fit()
+            # Beta: landing, opt-in feedback and all three tracks.
+            assert page.locator(".beta-feedback .beta-link").count() == 1
+            assert "issues/new?template=feedback-beta.md" in page.locator(".beta-link").get_attribute("href")
+            for route in ["fundamentals", "company", "games"]:
+                page.locator(f'#view [data-go="{route}"]').first.click()
+                assert page.locator("#view h1").count() == 1
+                fit()
+                page.locator('#nav [data-go="home"]').click() if width > 760 else page.evaluate("navigate('home')")
             # Alfa 2.0: empty progress, draft, navigation and campaign gates.
             page.locator('#view [data-go="ascension"]').click()
             assert page.locator("#view h1").inner_text().endswith("Mapa da ascensão")
@@ -54,6 +62,12 @@ try:
             page.locator(".exam-options button").first.click()
             assert page.locator(".exam-feedback").count() == 1
             fit()
+            # Reload and resume without losing the answered question.
+            page.reload()
+            page.locator('#view [data-go="exams"]').click()
+            page.locator('[data-exam-action="resume"]').click()
+            assert "1 respondidas" in page.locator(".exam-hud + .bar + .labnote").inner_text()
+            assert page.locator(".exam-feedback").count() == 1
             page.once("dialog", lambda dialog: dialog.accept())
             page.locator('[data-exam-action="finish"]').click()
             assert page.locator(".exam-result").count() == 1
