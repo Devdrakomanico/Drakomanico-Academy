@@ -1141,6 +1141,638 @@ window.academyExamData={
       ],
       "correct": 0,
       "e": "A figura 8 apresenta a separação de seis níveis com uma zona intermediária."
+    },
+    {
+      "id": "ssi-73",
+      "l": 1,
+      "t": 5,
+      "p": "16",
+      "type": "vf",
+      "q": "Confidencialidade, integridade e disponibilidade são as únicas características da informação segura citadas na aula.",
+      "options": [
+        "Falso",
+        "Verdadeiro"
+      ],
+      "correct": 0,
+      "e": "A aula enumera sete características, não apenas três."
+    },
+    {
+      "id": "ssi-74",
+      "l": 1,
+      "t": 4,
+      "p": "14–15",
+      "type": "assoc",
+      "q": "Associe: I. Produção; II. Transporte; III. Descarte. A. Transferência; B. Criação; C. Eliminação ao fim do ciclo.",
+      "options": [
+        "I-B; II-A; III-C",
+        "I-C; II-B; III-A",
+        "I-A; II-C; III-B",
+        "I-B; II-C; III-A"
+      ],
+      "correct": 0,
+      "e": "O ciclo distingue criação, circulação e encerramento da vida útil."
+    },
+    {
+      "id": "ssi-75",
+      "l": 1,
+      "t": 5,
+      "p": "16–17",
+      "type": "afirm",
+      "q": "I. Disponibilidade permite obter a informação quando necessária. II. Integridade preserva o conteúdo. III. A assinatura digital, por si só, garante disponibilidade.",
+      "options": [
+        "I e II apenas",
+        "I e III apenas",
+        "II e III apenas",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "Assinatura digital apoia autenticidade e não repúdio, não disponibilidade."
+    },
+    {
+      "id": "ssi-76",
+      "l": 1,
+      "t": 5,
+      "p": "16",
+      "type": "case",
+      "q": "Uma planilha sigilosa foi lida por pessoa não autorizada, sem alteração ou interrupção. Qual característica foi diretamente comprometida?",
+      "options": [
+        "Confidencialidade",
+        "Disponibilidade",
+        "Integridade necessariamente",
+        "Temporalidade"
+      ],
+      "correct": 0,
+      "e": "O acesso indevido compromete a confidencialidade mesmo sem modificar os dados."
+    },
+    {
+      "id": "ssi-77",
+      "l": 1,
+      "t": 1,
+      "p": "3–4",
+      "type": "vf",
+      "q": "A facilidade de acessar informação pela internet elimina a necessidade de avaliar a autenticidade da fonte.",
+      "options": [
+        "Falso",
+        "Verdadeiro"
+      ],
+      "correct": 0,
+      "e": "O acesso abundante pode gerar desinformação; validade e origem importam."
+    },
+    {
+      "id": "ssi-78",
+      "l": 2,
+      "t": 2,
+      "p": "9–10",
+      "type": "vf",
+      "q": "Uma informação confiável pode perder utilidade se chegar tarde demais para a decisão.",
+      "options": [
+        "Verdadeiro",
+        "Falso"
+      ],
+      "correct": 0,
+      "e": "A temporalidade considera o momento em que a informação é necessária."
+    },
+    {
+      "id": "ssi-79",
+      "l": 2,
+      "t": 3,
+      "p": "12",
+      "type": "assoc",
+      "q": "Associe: I. Imperfeição; II. Inconsistência; III. Discrepância. A. Sensores divergem sobre o mesmo fenômeno; B. Falha física ou posicionamento; C. Valores atípicos ou conflitantes.",
+      "options": [
+        "I-B; II-C; III-A",
+        "I-A; II-B; III-C",
+        "I-C; II-A; III-B",
+        "I-B; II-A; III-C"
+      ],
+      "correct": 0,
+      "e": "Essa é a distinção de problemas de coleta apresentada na aula."
+    },
+    {
+      "id": "ssi-80",
+      "l": 2,
+      "t": 4,
+      "p": "13–14",
+      "type": "afirm",
+      "q": "I. A base da pirâmide contém dados. II. A síntese tende a reduzir volume e aumentar valor. III. A inteligência ocupa a base.",
+      "options": [
+        "I e II apenas",
+        "I e III apenas",
+        "II e III apenas",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "A inteligência decisória é o nível superior; dados brutos ocupam a base."
+    },
+    {
+      "id": "ssi-81",
+      "l": 2,
+      "t": 3,
+      "p": "10–12",
+      "type": "case",
+      "q": "Uma empresa reúne mil registros de vendas. Para apresentar o total por mês, quais operações são mais diretamente úteis?",
+      "options": [
+        "Categorização, cálculo e condensação",
+        "Apenas criptografia",
+        "Assinatura e descarte",
+        "Somente autenticação"
+      ],
+      "correct": 0,
+      "e": "Agrupar por mês e calcular totais transforma registros em informação resumida."
+    },
+    {
+      "id": "ssi-82",
+      "l": 2,
+      "t": 1,
+      "p": "4–5",
+      "type": "vf",
+      "q": "A representação hexadecimal facilita a leitura de grupos de quatro bits.",
+      "options": [
+        "Verdadeiro",
+        "Falso"
+      ],
+      "correct": 0,
+      "e": "Cada algarismo hexadecimal representa um conjunto de quatro bits."
+    },
+    {
+      "id": "ssi-83",
+      "l": 3,
+      "t": 2,
+      "p": "6–8",
+      "type": "vf",
+      "q": "Os metadados auxiliam o SGBD a conhecer tipos, estruturas e restrições dos dados.",
+      "options": [
+        "Verdadeiro",
+        "Falso"
+      ],
+      "correct": 0,
+      "e": "O material compara metadados a um dicionário descritivo."
+    },
+    {
+      "id": "ssi-84",
+      "l": 3,
+      "t": 2,
+      "p": "5–8",
+      "type": "assoc",
+      "q": "Associe: I. DBA; II. DBP; III. Query. A. Solicitação de registros; B. Administração; C. Projeto da estrutura.",
+      "options": [
+        "I-B; II-C; III-A",
+        "I-A; II-B; III-C",
+        "I-C; II-A; III-B",
+        "I-B; II-A; III-C"
+      ],
+      "correct": 0,
+      "e": "DBA administra, DBP projeta e uma query solicita registros ao SGBD."
+    },
+    {
+      "id": "ssi-85",
+      "l": 3,
+      "t": 1,
+      "p": "3–4",
+      "type": "afirm",
+      "q": "I. O modelo relacional organiza tabelas. II. O SGBD centraliza operações. III. Cada aplicação precisa obrigatoriamente de banco exclusivo.",
+      "options": [
+        "I e II apenas",
+        "I e III apenas",
+        "II e III apenas",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "A evolução dos SGBDs permite aplicações compartilharem dados gerenciados."
+    },
+    {
+      "id": "ssi-86",
+      "l": 3,
+      "t": 4,
+      "p": "12–14",
+      "type": "case",
+      "q": "Uma diretoria quer analisar vendas históricas consolidadas e o setor comercial precisa de um recorte dos mesmos dados. Qual combinação se ajusta à aula?",
+      "options": [
+        "Data Warehouse e Data Mart",
+        "Firewall e Data Lake",
+        "CRM e antivírus",
+        "Dois bancos sequenciais exclusivos"
+      ],
+      "correct": 0,
+      "e": "O DW apoia análises; Data Mart representa um segmento do DW."
+    },
+    {
+      "id": "ssi-87",
+      "l": 3,
+      "t": 5,
+      "p": "14–16",
+      "type": "vf",
+      "q": "A gestão de permissões e a segurança de BDs dispensam procedimentos administrativos se houver SGBD.",
+      "options": [
+        "Falso",
+        "Verdadeiro"
+      ],
+      "correct": 0,
+      "e": "A proteção envolve recursos tecnológicos e ações administrativas."
+    },
+    {
+      "id": "ssi-88",
+      "l": 4,
+      "t": 1,
+      "p": "6–7",
+      "type": "vf",
+      "q": "O menor privilégio recomenda conceder somente os direitos de acesso necessários à operação.",
+      "options": [
+        "Verdadeiro",
+        "Falso"
+      ],
+      "correct": 0,
+      "e": "A aula recomenda revisar e reduzir direitos quando isso não prejudica a operação."
+    },
+    {
+      "id": "ssi-89",
+      "l": 4,
+      "t": 1,
+      "p": "3–6",
+      "type": "assoc",
+      "q": "Associe: I. Vulnerabilidade; II. Ameaça; III. Impacto. A. Dano ao negócio; B. Fragilidade; C. Possibilidade de exploração.",
+      "options": [
+        "I-B; II-C; III-A",
+        "I-A; II-B; III-C",
+        "I-C; II-A; III-B",
+        "I-B; II-A; III-C"
+      ],
+      "correct": 0,
+      "e": "Fragilidade, possibilidade de exploração e consequência são conceitos distintos."
+    },
+    {
+      "id": "ssi-90",
+      "l": 4,
+      "t": 1,
+      "p": "6",
+      "type": "afirm",
+      "q": "I. Ataque passivo busca acesso indevido. II. Ataque ativo pode modificar dados. III. Ações técnicas tornam o risco sempre zero.",
+      "options": [
+        "I e II apenas",
+        "I e III apenas",
+        "II e III apenas",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "A aula ressalta risco residual mesmo após medidas técnicas."
+    },
+    {
+      "id": "ssi-91",
+      "l": 4,
+      "t": 1,
+      "p": "5–6",
+      "type": "case",
+      "q": "Na matriz de risco da aula, uma vulnerabilidade tem grau de risco 4 e impacto 3. Qual é o produto utilizado na matriz?",
+      "options": [
+        "12",
+        "7",
+        "1",
+        "25"
+      ],
+      "correct": 0,
+      "e": "A matriz multiplica os graus de risco e impacto: 4 × 3 = 12."
+    },
+    {
+      "id": "ssi-92",
+      "l": 4,
+      "t": 1,
+      "p": "7",
+      "type": "case",
+      "q": "Um analista só precisa consultar relatórios. A conta atual também permite excluir registros. Qual princípio orienta retirar a permissão de exclusão?",
+      "options": [
+        "Menor privilégio",
+        "Participação universal",
+        "Condensação",
+        "Certificação digital"
+      ],
+      "correct": 0,
+      "e": "Manter apenas as permissões necessárias reduz a exposição."
+    },
+    {
+      "id": "ssi-93",
+      "l": 5,
+      "t": 1,
+      "p": "3–4",
+      "type": "assoc",
+      "q": "Associe: I. SCM; II. ERP; III. CRM. A. Clientes; B. Fornecedores; C. Operações internas.",
+      "options": [
+        "I-B; II-C; III-A",
+        "I-A; II-B; III-C",
+        "I-C; II-A; III-B",
+        "I-B; II-A; III-C"
+      ],
+      "correct": 0,
+      "e": "O diagrama da aula identifica esses três focos."
+    },
+    {
+      "id": "ssi-94",
+      "l": 5,
+      "t": 4,
+      "p": "13–15",
+      "type": "vf",
+      "q": "Um acesso identificado como anômalo por IA deve ser considerado necessariamente prova definitiva de ataque.",
+      "options": [
+        "Falso",
+        "Verdadeiro"
+      ],
+      "correct": 0,
+      "e": "A aula prevê investigação criteriosa antes de liberar acesso; anomalia sinaliza necessidade de análise."
+    },
+    {
+      "id": "ssi-95",
+      "l": 5,
+      "t": 4,
+      "p": "13–15",
+      "type": "afirm",
+      "q": "I. IA pode apoiar detecção de outliers. II. A privacidade dos dados de treinamento merece atenção. III. IA elimina a necessidade de controles humanos.",
+      "options": [
+        "I e II apenas",
+        "I e III apenas",
+        "II e III apenas",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "IA auxilia a segurança, mas não elimina procedimentos ou análise."
+    },
+    {
+      "id": "ssi-96",
+      "l": 5,
+      "t": 5,
+      "p": "15–16",
+      "type": "case",
+      "q": "Uma falha altera uma instrução de desligamento de máquina em sobrecarga. Qual característica dos dados foi afetada diretamente?",
+      "options": [
+        "Integridade",
+        "Temporalidade exclusivamente",
+        "Confidencialidade exclusivamente",
+        "Condensação"
+      ],
+      "correct": 0,
+      "e": "Alteração da instrução compromete sua integridade e pode causar danos físicos."
+    },
+    {
+      "id": "ssi-97",
+      "l": 5,
+      "t": 5,
+      "p": "16–17",
+      "type": "vf",
+      "q": "A atualização de sistemas industriais pode exigir paradas programadas, diferentemente de muitos sistemas administrativos.",
+      "options": [
+        "Verdadeiro",
+        "Falso"
+      ],
+      "correct": 0,
+      "e": "O ambiente fabril impõe exigências de produção e planejamento."
+    },
+    {
+      "id": "ssi-98",
+      "l": 6,
+      "t": 1,
+      "p": "3–4",
+      "type": "assoc",
+      "q": "Associe: I. Saber; II. Ter; III. Ser; IV. Fazer. A. Crachá; B. Biometria; C. Senha; D. Ritmo de digitação.",
+      "options": [
+        "I-C; II-A; III-B; IV-D",
+        "I-A; II-C; III-D; IV-B",
+        "I-B; II-D; III-A; IV-C",
+        "I-D; II-B; III-C; IV-A"
+      ],
+      "correct": 0,
+      "e": "A aula apresenta quatro aspectos de identificação."
+    },
+    {
+      "id": "ssi-99",
+      "l": 6,
+      "t": 1,
+      "p": "6–7",
+      "type": "vf",
+      "q": "BCP e DRP têm exatamente o mesmo objetivo: recuperar a operação normal, sem considerar continuidade.",
+      "options": [
+        "Falso",
+        "Verdadeiro"
+      ],
+      "correct": 0,
+      "e": "BCP mantém o negócio funcionando; DRP recupera a operação normal."
+    },
+    {
+      "id": "ssi-100",
+      "l": 6,
+      "t": 2,
+      "p": "8–9",
+      "type": "afirm",
+      "q": "I. A família 27000 trata da segurança da informação. II. A 27001 descreve requisitos de SGSI. III. Uma certificação garante ausência de incidentes.",
+      "options": [
+        "I e II apenas",
+        "I e III apenas",
+        "II e III apenas",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "Certificação verifica aderência a requisitos, não garante invulnerabilidade."
+    },
+    {
+      "id": "ssi-101",
+      "l": 6,
+      "t": 1,
+      "p": "6–7",
+      "type": "case",
+      "q": "O banco principal falhou. A empresa usa um procedimento alternativo para continuar atendendo enquanto a equipe restaura o serviço. Quais planos estão envolvidos?",
+      "options": [
+        "BCP para continuidade; DRP para recuperação",
+        "DRP para continuidade; CRM para recuperação",
+        "ISO 9000 e SCM",
+        "Apenas criptografia"
+      ],
+      "correct": 0,
+      "e": "O procedimento alternativo mantém o negócio; o plano de recuperação reduz indisponibilidade."
+    },
+    {
+      "id": "ssi-102",
+      "l": 6,
+      "t": 5,
+      "p": "15–17",
+      "type": "assoc",
+      "q": "Associe: I. ITIL; II. COBIT; III. ATT&CK. A. Conhecimento de táticas e técnicas adversárias; B. Gestão de serviços; C. Governança de TI.",
+      "options": [
+        "I-B; II-C; III-A",
+        "I-A; II-B; III-C",
+        "I-C; II-A; III-B",
+        "I-B; II-A; III-C"
+      ],
+      "correct": 0,
+      "e": "Os frameworks têm focos distintos e podem apoiar a segurança."
     }
+  ],
+  "summaries": [
+    [
+      [
+        "Mundo digital",
+        "A abundância de dados não garante conhecimento. Avaliar validade, qualidade, origem e acesso é essencial."
+      ],
+      [
+        "Sistemas da informação",
+        "A máquina computacional combina hardware e software para receber dados, processá-los e produzir resultados. Algoritmos orientam essas operações."
+      ],
+      [
+        "Sistemas nas corporações",
+        "Sistemas organizacionais atendem processos empresariais e públicos; ERP integra funções, CRM acompanha clientes e BI apoia análise."
+      ],
+      [
+        "Valor da informação",
+        "Dados são tratados para gerar informação e conhecimento. Valor e classificação orientam proteção. O ciclo inclui produção, manuseio, armazenamento, transporte e descarte."
+      ],
+      [
+        "Segurança da informação",
+        "Sete características: confidencialidade, integridade, disponibilidade, autenticidade, irretratabilidade (não repúdio), privacidade e auditabilidade. As três primeiras formam o núcleo clássico."
+      ]
+    ],
+    [
+      [
+        "Dados",
+        "Dados são matéria-prima para informação. Podem ser quantitativos ou qualitativos; representação digital usa bits e a hexadecimal facilita a leitura."
+      ],
+      [
+        "Qualidade",
+        "Relevância, precisão, confiabilidade e temporalidade devem ser avaliadas de acordo com a utilização."
+      ],
+      [
+        "Construção",
+        "Contextualizar, categorizar, calcular, corrigir e condensar agrega valor. Pré-tratamento investiga imperfeição, inconsistência e discrepância."
+      ],
+      [
+        "Conhecimento e inteligência",
+        "Comparação, síntese, conversão e análise geram conhecimento; a pirâmide parte dos dados até a inteligência decisória. Valor cresce enquanto volume tende a diminuir."
+      ],
+      [
+        "Privacidade",
+        "Firewall controla comunicações; antivírus e antispyware apoiam a proteção contra códigos maliciosos e programas espiões."
+      ]
+    ],
+    [
+      [
+        "Banco de dados",
+        "Organização de registros e relacionamentos. Modelos hierárquico, relacional, orientado a objetos e de rede; SGBD centraliza operações."
+      ],
+      [
+        "Manipulação",
+        "DBA administra recursos e segurança; DBP projeta estruturas. Metadados descrevem dados; queries solicitam registros ao SGBD."
+      ],
+      [
+        "SGBD",
+        "Gerencia operações, segurança e preservação dos registros. Cópias de segurança ajudam na recuperação, conforme planejamento."
+      ],
+      [
+        "Outros recipientes",
+        "Exportação de dados, Data Warehouse para análises, Data Mart como recorte do DW e Data Lake para dados brutos e estruturados."
+      ],
+      [
+        "Segurança em BDs",
+        "Ameaças e medidas de controle exigem cuidados técnicos e administrativos, controle de acesso e preservação dos dados."
+      ]
+    ],
+    [
+      [
+        "Risco e segurança",
+        "Vulnerabilidade é fragilidade; ameaça pode explorá-la; risco expressa probabilidade e impacto expressa dano. Ataque ativo altera ou subtrai dados; passivo busca acesso indevido. Contramedidas reduzem impactos."
+      ],
+      [
+        "Estrutura",
+        "Security Office organiza medidas de segurança. CSO coordena políticas e planos; CIO responde pela informação e tecnologias associadas."
+      ],
+      [
+        "Ação humana",
+        "Ameaças internas e externas podem envolver ação ou omissão; conscientização e procedimentos reduzem riscos."
+      ],
+      [
+        "SGSI",
+        "Sistema de Gestão de Segurança da Informação integra pessoas/cultura, processos e tecnologia. Plano Diretor orienta objetivos e decisões."
+      ],
+      [
+        "PSI",
+        "Política de Segurança da Informação padroniza condutas, deve estar alinhada à organização e legislação e disseminada ao corpo funcional."
+      ]
+    ],
+    [
+      [
+        "Evolução",
+        "Sistemas funcionais evoluem para sistemas integrados. SCM relaciona fornecedores, ERP operações internas e CRM clientes. BI e IA apoiam conhecimento."
+      ],
+      [
+        "Supersistemas",
+        "ERP integra áreas; BI auxilia análise para decisões. Integrações e comércio eletrônico exigem avaliar vulnerabilidades."
+      ],
+      [
+        "IA",
+        "Sistemas especialistas, aprendizado de máquina, redes neurais e Deep Learning são abordagens discutidas no material."
+      ],
+      [
+        "IA e segurança",
+        "Privacidade exige cuidados no tratamento e anonimização quando apropriada. Detecção de outliers pode identificar compras ou acessos anômalos para investigação."
+      ],
+      [
+        "Indústria",
+        "Integridade e disponibilidade podem afetar pessoas, produção e ambiente. Atualizações exigem planejamento de paradas; camadas ISA e DMZ separam ambientes."
+      ]
+    ],
+    [
+      [
+        "Controle de ameaças",
+        "Identificação pelo que se sabe, tem, é ou faz; criptografia protege confidencialidade, assinatura digital vincula autoria. BCP mantém negócios; DRP recupera operação normal."
+      ],
+      [
+        "ISO 27000",
+        "Família de normas para gestão da segurança e proteção de dados, com foco no SGSI e melhoria contínua."
+      ],
+      [
+        "27001",
+        "A aula apresenta requisitos de SGSI, ciclo PDCA e certificação de conformidade, sem garantia de invulnerabilidade."
+      ],
+      [
+        "Boas práticas",
+        "Hábitos de segurança e atenção à engenharia social. Triplo A: autenticação, autorização e auditabilidade (accounting na apostila)."
+      ],
+      [
+        "Frameworks",
+        "ITIL organiza serviços de TI; COBIT aborda governança e alinhamento ao negócio. ATT&CK, CIS Controls/Benchmarks e NIST CSF são citados como referências de defesa."
+      ]
+    ]
+  ],
+  "bosses": [
+    [
+      "Asterion",
+      "Guardião da Cidadela",
+      "#bd94f4",
+      "book"
+    ],
+    [
+      "Hexaris",
+      "Sentinela dos Dados",
+      "#77c8ef",
+      "crystal"
+    ],
+    [
+      "Vórtice",
+      "Colosso dos Bancos",
+      "#78d9b4",
+      "vault"
+    ],
+    [
+      "Vesper",
+      "Juiz das Ameaças",
+      "#ed9b9b",
+      "shield"
+    ],
+    [
+      "Mechanor",
+      "Oráculo Industrial",
+      "#edc17d",
+      "gear"
+    ],
+    [
+      "Nocturion",
+      "Guardião das Normas",
+      "#c6a7f8",
+      "crown"
+    ]
   ]
 };
