@@ -1601,6 +1601,1800 @@ window.academyExamData={
       ],
       "correct": 0,
       "e": "Os frameworks têm focos distintos e podem apoiar a segurança."
+    },
+    {
+      "id": "ssi-103",
+      "l": 1,
+      "t": 1,
+      "p": "3–4",
+      "q": "Um relatório viral apresenta números precisos, mas a fonte e possíveis alterações não podem ser verificadas. O que concluir?",
+      "options": [
+        "Precisão aparente não assegura confiabilidade",
+        "Quantidade de detalhes comprova autenticidade",
+        "Acesso público assegura integridade",
+        "Rapidez assegura conhecimento"
+      ],
+      "correct": 0,
+      "e": "A validade e a origem precisam ser avaliadas.",
+      "why": [
+        "A validade e a origem precisam ser avaliadas.",
+        "Detalhes não provam autoria.",
+        "Acesso público não impede alteração.",
+        "Velocidade não equivale a compreensão."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-104",
+      "l": 1,
+      "t": 1,
+      "p": "4",
+      "q": "Duas equipes consultam as mesmas fontes; apenas uma compara evidências e produz conclusões úteis. Qual seu diferencial?",
+      "options": [
+        "Transformar informação em conhecimento",
+        "Possuir dados digitais",
+        "Armazenar mais rapidamente",
+        "Tornar os dados públicos"
+      ],
+      "correct": 0,
+      "e": "A análise agrega valor.",
+      "why": [
+        "A análise agrega valor.",
+        "Ambas possuem os dados.",
+        "Velocidade não implica análise.",
+        "Publicidade não explica o diferencial."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-105",
+      "l": 1,
+      "t": 2,
+      "p": "7–8",
+      "q": "Um sensor mede temperatura e uma máquina aciona um ventilador conforme instruções. Qual sequência está correta?",
+      "options": [
+        "Entrada pelo sensor, processamento pela CPU, saída pelo atuador",
+        "Entrada pela CPU, processamento pelo sensor, saída pela memória",
+        "Entrada pelo atuador, processamento pela memória, saída pelo sensor",
+        "Comunicação substitui o processamento"
+      ],
+      "correct": 0,
+      "e": "A máquina recebe, processa e atua.",
+      "why": [
+        "A máquina recebe, processa e atua.",
+        "Sensor coleta, CPU processa.",
+        "Atuador é saída; memória auxilia a CPU.",
+        "Comunicação não substitui instruções."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-106",
+      "l": 1,
+      "t": 2,
+      "p": "8–9",
+      "q": "Por que protocolos de comunicação são relevantes na transferência entre máquinas?",
+      "options": [
+        "Definem procedimentos de troca e ajudam a preservar a integridade",
+        "Substituem o software de processamento",
+        "Transformam dados em conhecimento automaticamente",
+        "Dispensam todos os outros controles"
+      ],
+      "correct": 0,
+      "e": "Protocolos organizam a comunicação.",
+      "why": [
+        "Protocolos organizam a comunicação.",
+        "O software ainda executa a lógica.",
+        "Conhecimento exige análise.",
+        "Protocolos não resolvem todos os riscos."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-107",
+      "l": 1,
+      "t": 3,
+      "p": "10–12",
+      "q": "Uma prefeitura digitaliza atendimento e guarda cadastros de cidadãos. Qual cuidado corresponde à aula?",
+      "options": [
+        "Privacidade e auditabilidade dos tratamentos",
+        "Acesso irrestrito aos cadastros por serem públicos",
+        "Segurança somente em operações de faturamento",
+        "Auditoria em substituição à privacidade"
+      ],
+      "correct": 0,
+      "e": "A gestão pública também precisa proteger dados.",
+      "why": [
+        "A gestão pública também precisa proteger dados.",
+        "Serviço público não torna todo dado público.",
+        "Segurança independe de receita.",
+        "Auditoria e privacidade são complementares."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-108",
+      "l": 1,
+      "t": 3,
+      "p": "10",
+      "q": "Compras, vendas e faturamento funcionam isoladamente. Qual sistema caracteriza a integração dessas funções?",
+      "options": [
+        "ERP",
+        "CRM como equivalente de todas as áreas",
+        "Antivírus corporativo",
+        "Sistema de sensores"
+      ],
+      "correct": 0,
+      "e": "ERP integra funções de gestão.",
+      "why": [
+        "ERP integra funções de gestão.",
+        "CRM tem foco no relacionamento com clientes.",
+        "Antivírus é controle de segurança.",
+        "Sensores coletam dados."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-109",
+      "l": 1,
+      "t": 4,
+      "p": "13",
+      "q": "Qual ordem de restrição de sigilo é apresentada no material?",
+      "options": [
+        "Pública, reservada, confidencial",
+        "Confidencial, pública, reservada",
+        "Reservada, confidencial, pública",
+        "Operacional, gerencial, estratégico"
+      ],
+      "correct": 0,
+      "e": "São os três graus em ordem crescente.",
+      "why": [
+        "São os três graus em ordem crescente.",
+        "Confidencial é mais restrita.",
+        "Pública é menos restrita.",
+        "Esses são níveis organizacionais."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-110",
+      "l": 1,
+      "t": 4,
+      "p": "14",
+      "q": "Um gerente regional cruza vendas e custos para definir metas táticas. Qual nível usa?",
+      "options": [
+        "Gerencial",
+        "Operacional",
+        "Estratégico necessariamente",
+        "Confidencial"
+      ],
+      "correct": 0,
+      "e": "Gestão intermediária apoia decisões táticas.",
+      "why": [
+        "Gestão intermediária apoia decisões táticas.",
+        "Operacional apoia tarefas cotidianas.",
+        "Estratégico é a alta gestão.",
+        "Confidencial é classificação de sigilo."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-111",
+      "l": 1,
+      "t": 4,
+      "p": "14–15",
+      "q": "Uma informação perde utilidade e é eliminada após revisão de seu sigilo. Qual interpretação se aplica?",
+      "options": [
+        "O descarte encerra o ciclo e requer cuidado",
+        "O descarte pertence à produção",
+        "O armazenamento encerra todo ciclo",
+        "A classificação elimina riscos de transporte"
+      ],
+      "correct": 0,
+      "e": "A proteção acompanha o ciclo até o descarte.",
+      "why": [
+        "A proteção acompanha o ciclo até o descarte.",
+        "Produção inicia o ciclo.",
+        "Transporte e descarte ainda existem.",
+        "Classificação não elimina exposição."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-112",
+      "l": 1,
+      "t": 5,
+      "p": "16",
+      "q": "Registros não permitem verificar quem realizou alterações. Qual característica está mais diretamente prejudicada?",
+      "options": [
+        "Auditabilidade",
+        "Disponibilidade",
+        "Relevância",
+        "Temporalidade"
+      ],
+      "correct": 0,
+      "e": "Auditabilidade permite verificar operações.",
+      "why": [
+        "Auditabilidade permite verificar operações.",
+        "Não foi relatada indisponibilidade.",
+        "Relevância é utilidade.",
+        "Temporalidade é adequação ao momento."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-113",
+      "l": 1,
+      "t": 5,
+      "p": "16–17",
+      "q": "A autoria de um documento digital está em disputa. O que a assinatura busca sustentar segundo a aula?",
+      "options": [
+        "Autenticidade e irretratabilidade",
+        "Disponibilidade e relevância",
+        "Confidencialidade automática",
+        "Temporalidade e precisão"
+      ],
+      "correct": 0,
+      "e": "A assinatura vincula autoria verificável e não repúdio.",
+      "why": [
+        "A assinatura vincula autoria verificável e não repúdio.",
+        "Não garante acesso nem utilidade.",
+        "Assinar não equivale a cifrar.",
+        "Não determina a qualidade da coleta."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-114",
+      "l": 1,
+      "t": 4,
+      "p": "14",
+      "q": "Associe I. Operacional; II. Gerencial; III. Estratégico. A. Internacionalização; B. Tarefa diária; C. Análise tática.",
+      "options": [
+        "I-B; II-C; III-A",
+        "I-A; II-B; III-C",
+        "I-C; II-A; III-B",
+        "I-B; II-A; III-C"
+      ],
+      "correct": 0,
+      "e": "A ordem segue a hierarquia da aula.",
+      "why": [
+        "A ordem segue a hierarquia da aula.",
+        "Internacionalização não é operação diária.",
+        "Análise tática é gerencial.",
+        "Inverte gerencial e estratégico."
+      ],
+      "type": "assoc",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-115",
+      "l": 1,
+      "t": 5,
+      "p": "16",
+      "q": "I. Confidencialidade limita acesso indevido. II. Auditabilidade permite verificação. III. Disponibilidade exige tornar dados públicos. Quais corretas?",
+      "options": [
+        "I e II",
+        "I e III",
+        "II e III",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "Disponibilidade não exige publicidade.",
+      "why": [
+        "Disponibilidade não exige publicidade.",
+        "III está incorreta.",
+        "III está incorreta e I é correta.",
+        "Nem todo dado disponível é público."
+      ],
+      "type": "afirm",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-116",
+      "l": 2,
+      "t": 1,
+      "p": "2–3",
+      "q": "As mesmas notas geram média, distribuição e comparação por turma. Qual conceito explica isso?",
+      "options": [
+        "Um conjunto de dados pode originar várias informações",
+        "Cada dado admite uma única informação",
+        "A média elimina contexto",
+        "A análise transforma informação em dado bruto"
+      ],
+      "correct": 0,
+      "e": "Objetivos diferentes extraem informações distintas.",
+      "why": [
+        "Objetivos diferentes extraem informações distintas.",
+        "Não existe relação obrigatória de um para um.",
+        "Médias precisam de contexto.",
+        "Análise agrega valor aos dados."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-117",
+      "l": 2,
+      "t": 1,
+      "p": "3",
+      "q": "Uma opinião de satisfação é registrada em escala de 1 a 5. O que ocorre?",
+      "options": [
+        "Representação numérica de avaliação qualitativa",
+        "Comprovação da veracidade da opinião",
+        "Conversão em medição física",
+        "Autenticação do respondente"
+      ],
+      "correct": 0,
+      "e": "A escala permite análise quantitativa de opiniões.",
+      "why": [
+        "A escala permite análise quantitativa de opiniões.",
+        "Números não garantem sinceridade.",
+        "Opinião não vira medição física.",
+        "Autenticação trata da identidade."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-118",
+      "l": 2,
+      "t": 1,
+      "p": "4–5",
+      "q": "Qual relação binário/hexadecimal está correta?",
+      "options": [
+        "Um algarismo hexadecimal representa quatro bits",
+        "Quatro algarismos hexadecimais representam um bit",
+        "Um algarismo hexadecimal representa oito bytes",
+        "Hexadecimal dispensa representação digital"
+      ],
+      "correct": 0,
+      "e": "Dezesseis valores correspondem a quatro bits.",
+      "why": [
+        "Dezesseis valores correspondem a quatro bits.",
+        "A relação está invertida.",
+        "O tamanho está incorreto.",
+        "É outra representação de dados digitais."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-119",
+      "l": 2,
+      "t": 2,
+      "p": "8–10",
+      "q": "Dois relatórios são igualmente precisos e confiáveis, mas apenas um contém as variáveis necessárias à decisão. Qual critério distingue os dois?",
+      "options": [
+        "Relevância",
+        "Confiabilidade",
+        "Precisão",
+        "Auditabilidade"
+      ],
+      "correct": 0,
+      "e": "Relevância depende da utilidade ao objetivo.",
+      "why": [
+        "Relevância depende da utilidade ao objetivo.",
+        "Ambos são confiáveis.",
+        "Ambos são precisos.",
+        "Auditabilidade é possibilidade de verificação."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-120",
+      "l": 2,
+      "t": 2,
+      "p": "9",
+      "q": "Uma fonte confiável mede variações com resolução insuficiente. Qual qualidade investigar?",
+      "options": [
+        "Precisão",
+        "Temporalidade",
+        "Confidencialidade",
+        "Relevância exclusivamente"
+      ],
+      "correct": 0,
+      "e": "Resolução insuficiente prejudica a precisão exigida.",
+      "why": [
+        "Resolução insuficiente prejudica a precisão exigida.",
+        "Não há atraso descrito.",
+        "Não há exposição indevida.",
+        "O problema específico é a capacidade de medir."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-121",
+      "l": 2,
+      "t": 3,
+      "p": "10–11",
+      "q": "O diretor quer totais por filial a partir de vendas individuais. Quais operações são mais adequadas?",
+      "options": [
+        "Categorizar, calcular e condensar",
+        "Condensar sem identificar grupos",
+        "Criptografar e autenticar",
+        "Corrigir todas as vendas para a média"
+      ],
+      "correct": 0,
+      "e": "Agrupar e resumir produz a informação pedida.",
+      "why": [
+        "Agrupar e resumir produz a informação pedida.",
+        "Sem grupos não há total por filial.",
+        "Proteção não calcula totais.",
+        "Alterar vendas destrói dados."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-122",
+      "l": 2,
+      "t": 3,
+      "p": "12",
+      "q": "Um sensor deslocado mede errado; dois outros divergem sobre o mesmo fenômeno. Classifique os problemas.",
+      "options": [
+        "Imperfeição e discrepância",
+        "Discrepância e imperfeição",
+        "Inconsistência e condensação",
+        "Temporalidade e relevância"
+      ],
+      "correct": 0,
+      "e": "Posicionamento é imperfeição; divergência é discrepância.",
+      "why": [
+        "Posicionamento é imperfeição; divergência é discrepância.",
+        "A ordem está invertida.",
+        "Condensação é operação de conversão.",
+        "São qualidades, não os problemas descritos."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-123",
+      "l": 2,
+      "t": 4,
+      "p": "13–14",
+      "q": "Uma base volumosa é sintetizada em indicadores para decisões. Qual tendência a pirâmide destaca?",
+      "options": [
+        "Valor aumenta e volume tende a diminuir",
+        "Valor diminui e volume aumenta",
+        "Ambos sempre aumentam",
+        "Inteligência antecede a coleta"
+      ],
+      "correct": 0,
+      "e": "Síntese e compreensão agregam valor.",
+      "why": [
+        "Síntese e compreensão agregam valor.",
+        "É o sentido oposto.",
+        "A aula destaca relação inversa.",
+        "Dados são a base."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-124",
+      "l": 2,
+      "t": 4,
+      "p": "13–14",
+      "q": "Um gestor compara indicadores e aplica o entendimento a uma decisão. Qual distinção é adequada?",
+      "options": [
+        "Análise constrói conhecimento; sua aplicação à decisão corresponde à inteligência no modelo",
+        "O indicador bruto já é inteligência",
+        "Decisão independe de conhecimento",
+        "Toda informação é automaticamente conhecimento"
+      ],
+      "correct": 0,
+      "e": "A pirâmide distingue informação, conhecimento e inteligência.",
+      "why": [
+        "A pirâmide distingue informação, conhecimento e inteligência.",
+        "Indicador é etapa anterior.",
+        "Conhecimento fundamenta decisão.",
+        "Análise é necessária."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-125",
+      "l": 2,
+      "t": 5,
+      "p": "16–17",
+      "q": "É preciso controlar comunicações entre redes e combater programas espiões. Qual par corresponde às funções?",
+      "options": [
+        "Firewall e antispyware",
+        "Antispyware e firewall",
+        "ERP e SGBD",
+        "Antivírus e Data Mart"
+      ],
+      "correct": 0,
+      "e": "Firewall controla tráfego; antispyware visa programas espiões.",
+      "why": [
+        "Firewall controla tráfego; antispyware visa programas espiões.",
+        "Funções invertidas.",
+        "São ferramentas de gestão e dados.",
+        "Data Mart não combate malware."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-126",
+      "l": 2,
+      "t": 5,
+      "p": "16–17",
+      "q": "I. Firewall controla comunicações. II. Antispyware combate programas espiões. III. Os dois substituem todos os controles. Quais corretas?",
+      "options": [
+        "I e II",
+        "I e III",
+        "II e III",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "Controles são complementares.",
+      "why": [
+        "Controles são complementares.",
+        "III é incorreta.",
+        "III é incorreta e I é correta.",
+        "Não há proteção universal."
+      ],
+      "type": "afirm",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-127",
+      "l": 2,
+      "t": 2,
+      "p": "8–10",
+      "q": "Associe I. Relevância; II. Confiabilidade; III. Temporalidade. A. Origem; B. Utilidade; C. Momento.",
+      "options": [
+        "I-B; II-A; III-C",
+        "I-A; II-C; III-B",
+        "I-C; II-B; III-A",
+        "I-B; II-C; III-A"
+      ],
+      "correct": 0,
+      "e": "Os critérios distinguem utilidade, origem e tempo.",
+      "why": [
+        "Os critérios distinguem utilidade, origem e tempo.",
+        "Troca os três critérios.",
+        "Confunde relevância com tempo.",
+        "Inverte confiabilidade e temporalidade."
+      ],
+      "type": "assoc",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-128",
+      "l": 2,
+      "t": 3,
+      "p": "12",
+      "q": "Uma medição destoa muito do histórico. Qual procedimento inicial é coerente?",
+      "options": [
+        "Investigar inconsistência, comparar histórico e verificar o coletor",
+        "Substituir todas as leituras pela média",
+        "Classificar qualquer desvio como ataque confirmado",
+        "Aumentar sigilo sem verificar o sensor"
+      ],
+      "correct": 0,
+      "e": "Pré-tratamento investiga valores atípicos.",
+      "why": [
+        "Pré-tratamento investiga valores atípicos.",
+        "Correção indiscriminada pode apagar dados válidos.",
+        "Anomalia não comprova ataque.",
+        "Sigilo não resolve qualidade da coleta."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-129",
+      "l": 3,
+      "t": 1,
+      "p": "4",
+      "q": "Qual modelo de banco organiza dados em estruturas de árvore?",
+      "options": [
+        "Hierárquico",
+        "Relacional",
+        "Data Warehouse",
+        "Data Mart"
+      ],
+      "correct": 0,
+      "e": "O modelo hierárquico usa árvores.",
+      "why": [
+        "O modelo hierárquico usa árvores.",
+        "Relacional organiza tabelas.",
+        "DW apoia compartilhamento e análise.",
+        "Data Mart é recorte de DW."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-130",
+      "l": 3,
+      "t": 1,
+      "p": "3–4",
+      "q": "Várias aplicações consomem registros comuns sem cópias isoladas. Qual componente intermedeia a gestão?",
+      "options": [
+        "SGBD",
+        "DBP como programa",
+        "Firewall",
+        "CRM"
+      ],
+      "correct": 0,
+      "e": "SGBD gerencia operações sobre dados.",
+      "why": [
+        "SGBD gerencia operações sobre dados.",
+        "DBP é profissional de projeto.",
+        "Firewall controla comunicações.",
+        "CRM é sistema de relacionamento."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-131",
+      "l": 3,
+      "t": 2,
+      "p": "6–8",
+      "q": "O SGBD interpreta um código numérico como atributo de produto. Qual recurso descreve sua estrutura?",
+      "options": [
+        "Metadados",
+        "Criptografia",
+        "Redundância física",
+        "Data Mart"
+      ],
+      "correct": 0,
+      "e": "Metadados descrevem tipos e estruturas.",
+      "why": [
+        "Metadados descrevem tipos e estruturas.",
+        "Cifrar não define significado.",
+        "Redundância não descreve atributos.",
+        "Data Mart não é requisito."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-132",
+      "l": 3,
+      "t": 2,
+      "p": "8–9",
+      "q": "Qual comando SQL a aula exemplifica para combinar registros de tabelas relacionadas?",
+      "options": [
+        "JOIN",
+        "SELECT isolado sem relação",
+        "Backup",
+        "Firewall"
+      ],
+      "correct": 0,
+      "e": "JOIN permite relacionar tabelas.",
+      "why": [
+        "JOIN permite relacionar tabelas.",
+        "SELECT isolado não explicita a combinação.",
+        "Backup preserva dados.",
+        "Firewall não consulta tabelas."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-133",
+      "l": 3,
+      "t": 3,
+      "p": "10–11",
+      "q": "O registro 1234 foi armazenado com soma dos dígitos 10. A leitura retorna 1237 e 10. O que conclui o exemplo hipotético?",
+      "options": [
+        "Detecta alteração, mas uma soma não identifica sozinha o original",
+        "Registro íntegro porque a soma não mudou",
+        "Sempre recupera o original pela soma única",
+        "Somente a confidencialidade foi afetada"
+      ],
+      "correct": 0,
+      "e": "A soma recalculada é 12; diverge de 10.",
+      "why": [
+        "A soma recalculada é 12; diverge de 10.",
+        "As somas não coincidem.",
+        "Vários valores podem ter a mesma soma.",
+        "É questão de integridade."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-134",
+      "l": 3,
+      "t": 3,
+      "p": "10",
+      "q": "Qual distinção entre redundância de gravação e detecção de erros de registros aparece na aula?",
+      "options": [
+        "Redundância pode caber ao sistema operacional; detecção envolve algoritmos do SGBD",
+        "Ambas cabem exclusivamente ao DBP",
+        "São autenticação e autorização",
+        "SGBD administra toda latência da rede"
+      ],
+      "correct": 0,
+      "e": "Há responsabilidades distintas de infraestrutura e banco.",
+      "why": [
+        "Há responsabilidades distintas de infraestrutura e banco.",
+        "DBP projeta estruturas.",
+        "Não são funções de identidade ou permissão.",
+        "O trânsito de rede não é todo gerido pelo SGBD."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-135",
+      "l": 3,
+      "t": 3,
+      "p": "11",
+      "q": "Registros estão íntegros, mas solicitações concorrentes atrasam consultas essenciais. Qual medida é discutida?",
+      "options": [
+        "Organizar filas e eventualmente priorizar requisições",
+        "Aumentar somente o sigilo",
+        "Trocar metadados por criptografia",
+        "Eliminar as consultas"
+      ],
+      "correct": 0,
+      "e": "Filas e prioridade podem reduzir latência.",
+      "why": [
+        "Filas e prioridade podem reduzir latência.",
+        "Sigilo não resolve filas.",
+        "Metadados continuam necessários.",
+        "A solução deve atender as consultas."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-136",
+      "l": 3,
+      "t": 4,
+      "p": "11–12",
+      "q": "Faturamento calcula preço com custo exportado antes da atualização do estoque. Qual falha ocorre?",
+      "options": [
+        "Inconsistência temporal entre bancos",
+        "Ataque passivo necessariamente",
+        "Falha de assinatura digital",
+        "Falha de biometria"
+      ],
+      "correct": 0,
+      "e": "A informação exportada pode estar desatualizada.",
+      "why": [
+        "A informação exportada pode estar desatualizada.",
+        "Não há acesso malicioso descrito.",
+        "Não há assinatura envolvida.",
+        "Não há identificação biométrica."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-137",
+      "l": 3,
+      "t": 4,
+      "p": "12–14",
+      "q": "Qual arquitetura a aula propõe para compartilhar registros consistentes e consultar histórico de bancos isolados?",
+      "options": [
+        "Data Warehouse",
+        "Data Lake como sinônimo obrigatório",
+        "Firewall",
+        "Data Mart como fonte universal"
+      ],
+      "correct": 0,
+      "e": "DW reúne registros compartilhados e históricos.",
+      "why": [
+        "DW reúne registros compartilhados e históricos.",
+        "A aula distingue DW e Lake.",
+        "Firewall não consolida dados.",
+        "Mart é recorte de DW."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-138",
+      "l": 3,
+      "t": 5,
+      "p": "15–16",
+      "q": "Uma pessoa tenta deduzir informações individuais restritas a partir de totais autorizados. Qual controle é pertinente?",
+      "options": [
+        "Controle de inferência",
+        "Controle de fluxo exclusivamente",
+        "Redundância de disco",
+        "Latência"
+      ],
+      "correct": 0,
+      "e": "Inferência trata de deduções indevidas.",
+      "why": [
+        "Inferência trata de deduções indevidas.",
+        "Fluxo trata da circulação de informações.",
+        "Redundância protege armazenamento.",
+        "Latência mede atraso."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-139",
+      "l": 3,
+      "t": 5,
+      "p": "15–16",
+      "q": "Uma política impede circulação de informação entre níveis de classificação incompatíveis. Qual controle se relaciona?",
+      "options": [
+        "Controle de fluxo",
+        "Controle de inferência",
+        "Condensação",
+        "OLAP"
+      ],
+      "correct": 0,
+      "e": "Fluxo restringe circulação conforme regras.",
+      "why": [
+        "Fluxo restringe circulação conforme regras.",
+        "Inferência trata de dedução.",
+        "Condensação resume.",
+        "OLAP apoia análise."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-140",
+      "l": 3,
+      "t": 5,
+      "p": "15–16",
+      "q": "I. Controle de acesso delimita operações. II. Criptografia dificulta leitura indevida. III. Controle de inferência é sinônimo de backup. Quais corretas?",
+      "options": [
+        "I e II",
+        "I e III",
+        "II e III",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "Inferência e backup são distintos.",
+      "why": [
+        "Inferência e backup são distintos.",
+        "III é falsa.",
+        "III é falsa e I é verdadeira.",
+        "A terceira afirmativa é incorreta."
+      ],
+      "type": "afirm",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-141",
+      "l": 3,
+      "t": 4,
+      "p": "13–14",
+      "q": "Associe I. DW; II. Data Mart; III. Data Lake. A. Recorte analítico; B. Compartilhamento estruturado; C. Dados brutos e estruturados.",
+      "options": [
+        "I-B; II-A; III-C",
+        "I-C; II-B; III-A",
+        "I-A; II-C; III-B",
+        "I-B; II-C; III-A"
+      ],
+      "correct": 0,
+      "e": "É a distinção apresentada pela aula.",
+      "why": [
+        "É a distinção apresentada pela aula.",
+        "Confunde Lake e DW.",
+        "Confunde as três arquiteturas.",
+        "Inverte Mart e Lake."
+      ],
+      "type": "assoc",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-142",
+      "l": 4,
+      "t": 1,
+      "p": "5–6",
+      "q": "Na matriz didática, risco 5 e impacto 2; outra vulnerabilidade tem risco 3 e impacto 4. Qual produto é maior?",
+      "options": [
+        "A segunda: 12, contra 10",
+        "A primeira: 7, contra 7",
+        "A primeira: 10, contra 7",
+        "Empate em 25"
+      ],
+      "correct": 0,
+      "e": "5×2=10; 3×4=12.",
+      "why": [
+        "5×2=10; 3×4=12.",
+        "A matriz multiplica, não soma.",
+        "O segundo produto é 12.",
+        "Os produtos não são iguais."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-143",
+      "l": 4,
+      "t": 1,
+      "p": "6",
+      "q": "Uma ação clandestina lê registros sem alteração; outra modifica registros. Como a aula classifica os ataques?",
+      "options": [
+        "Passivo e ativo",
+        "Ativo e passivo",
+        "Ambos necessariamente ativos",
+        "Ambos naturais"
+      ],
+      "correct": 0,
+      "e": "Acesso indevido é passivo; modificação é ativa.",
+      "why": [
+        "Acesso indevido é passivo; modificação é ativa.",
+        "A ordem está invertida.",
+        "O primeiro é passivo no modelo.",
+        "São ações intencionais."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-144",
+      "l": 4,
+      "t": 1,
+      "p": "6–7",
+      "q": "Controles técnicos reduzem risco, mas a organização também planeja reduzir danos de um eventual incidente. Por quê?",
+      "options": [
+        "Risco residual permanece e contramedidas mitigam impacto",
+        "Controles técnicos tornam risco zero",
+        "Impacto não se relaciona ao negócio",
+        "Contramedidas só protegem ativos inexistentes"
+      ],
+      "correct": 0,
+      "e": "A aula distingue redução de risco e mitigação de consequências.",
+      "why": [
+        "A aula distingue redução de risco e mitigação de consequências.",
+        "Risco nunca é garantidamente zero.",
+        "Impacto representa dano.",
+        "Contramedidas protegem ativos existentes."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-145",
+      "l": 4,
+      "t": 1,
+      "p": "7",
+      "q": "Uma rede emprega controles sucessivos em camadas; outra combina estratégias diferentes para a mesma ameaça. Quais princípios?",
+      "options": [
+        "Defesa em profundidade e diversidade de defesa",
+        "Diversidade e menor privilégio",
+        "Menor privilégio e participação universal",
+        "Simplicidade e temporalidade"
+      ],
+      "correct": 0,
+      "e": "Camadas são profundidade; estratégias distintas são diversidade.",
+      "why": [
+        "Camadas são profundidade; estratégias distintas são diversidade.",
+        "A segunda não trata de permissões.",
+        "Não há redução de direitos nem adesão coletiva.",
+        "Não nomeiam os controles descritos."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-146",
+      "l": 4,
+      "t": 1,
+      "p": "7",
+      "q": "Uma fragilidade aparentemente pequena pode permitir danos maiores. Qual princípio orienta investigá-la?",
+      "options": [
+        "Identificação do elo mais fraco",
+        "Menor privilégio exclusivamente",
+        "Condensação",
+        "Certificação externa"
+      ],
+      "correct": 0,
+      "e": "A aula alerta sobre fragilidades usadas como entrada.",
+      "why": [
+        "A aula alerta sobre fragilidades usadas como entrada.",
+        "Menor privilégio limita direitos.",
+        "Condensação trata dados.",
+        "Certificação não substitui avaliação."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-147",
+      "l": 4,
+      "t": 2,
+      "p": "8–9",
+      "q": "Qual distinção entre CIO e CSO corresponde à aula?",
+      "options": [
+        "CIO: informação digital e tecnologias; CSO: processos e políticas de segurança",
+        "CIO: projeto de banco; CSO: administração de banco",
+        "Ambos apenas infraestrutura física",
+        "CSO: vendas; CIO: certificação externa"
+      ],
+      "correct": 0,
+      "e": "Os papéis têm focos distintos de TI e segurança.",
+      "why": [
+        "Os papéis têm focos distintos de TI e segurança.",
+        "DBP e DBA são papéis de banco.",
+        "Abrangem mais que hardware.",
+        "Não corresponde às atribuições."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-148",
+      "l": 4,
+      "t": 3,
+      "p": "10–12",
+      "q": "Um colaborador ignora um procedimento sem intenção de causar dano. Qual resposta conceitual?",
+      "options": [
+        "A omissão pode ser ameaça interna involuntária; treinamento importa",
+        "Só ameaças externas importam",
+        "Sem dolo não existe dano",
+        "Basta comprar equipamento"
+      ],
+      "correct": 0,
+      "e": "A ação ou omissão culposa pode gerar incidente.",
+      "why": [
+        "A ação ou omissão culposa pode gerar incidente.",
+        "Ameaças internas são estudadas.",
+        "Dano pode ocorrer sem intenção.",
+        "Cultura e processos também importam."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-149",
+      "l": 4,
+      "t": 4,
+      "p": "13–14",
+      "q": "A direção define objetivos de proteção e tolerância a riscos. Qual documento orienta essa estratégia?",
+      "options": [
+        "Plano diretor de segurança",
+        "Registro isolado de auditoria",
+        "Plano de vendas",
+        "Senha administrativa"
+      ],
+      "correct": 0,
+      "e": "Plano diretor orienta objetivos e decisões.",
+      "why": [
+        "Plano diretor orienta objetivos e decisões.",
+        "Auditoria verifica, não substitui planejamento.",
+        "Vendas não é estratégia de segurança.",
+        "Senha é credencial."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-150",
+      "l": 4,
+      "t": 4,
+      "p": "14",
+      "q": "A empresa compra tecnologia, mas não define processos ou responsáveis. Qual lacuna revela o modelo do SGSI?",
+      "options": [
+        "Pessoas/cultura e processos insuficientes",
+        "Apenas mais tecnologia",
+        "Tecnologia substitui os demais pilares",
+        "Falta apenas confidencialidade como pilar de gestão"
+      ],
+      "correct": 0,
+      "e": "Os três pilares são complementares.",
+      "why": [
+        "Os três pilares são complementares.",
+        "Mais tecnologia não supre os outros.",
+        "Nenhum pilar substitui os demais.",
+        "Confidencialidade é característica da informação segura."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-151",
+      "l": 4,
+      "t": 5,
+      "p": "15–16",
+      "q": "A empresa precisa estabelecer regras de senhas, comunicação e backup para colaboradores. Qual instrumento?",
+      "options": [
+        "PSI",
+        "Data Warehouse",
+        "Matriz de risco isolada",
+        "Certificado individual"
+      ],
+      "correct": 0,
+      "e": "PSI padroniza condutas.",
+      "why": [
+        "PSI padroniza condutas.",
+        "DW é repositório.",
+        "Matriz apoia decisão, mas não contém a política.",
+        "Certificado apoia identificação."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-152",
+      "l": 4,
+      "t": 5,
+      "p": "16–17",
+      "q": "A empresa permite dispositivos pessoais no trabalho (BYOD). Qual decisão segue a aula?",
+      "options": [
+        "Definir regras de segurança na PSI",
+        "Considerar dispositivos pessoais confiáveis por definição",
+        "Dispensar políticas para esses dispositivos",
+        "Substituir SGSI por permissão verbal"
+      ],
+      "correct": 0,
+      "e": "BYOD demanda procedimentos de segurança.",
+      "why": [
+        "BYOD demanda procedimentos de segurança.",
+        "Posse pessoal não garante segurança.",
+        "Acesso corporativo requer controles.",
+        "Permissão verbal não substitui gestão."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-153",
+      "l": 4,
+      "t": 4,
+      "p": "12–14",
+      "q": "I. SGSI reúne ações organizadas. II. Pessoas e processos importam. III. Plano diretor dispensa melhoria contínua. Quais corretas?",
+      "options": [
+        "I e II",
+        "I e III",
+        "II e III",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "O planejamento deve ser revisto.",
+      "why": [
+        "O planejamento deve ser revisto.",
+        "III é incorreta.",
+        "III é incorreta e I é correta.",
+        "Melhoria contínua não é dispensada."
+      ],
+      "type": "afirm",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-154",
+      "l": 4,
+      "t": 1,
+      "p": "3–6",
+      "q": "Associe I. Risco; II. Impacto; III. Contramedida. A. Consequência; B. Probabilidade estimada no modelo; C. Mitigação de consequências.",
+      "options": [
+        "I-B; II-A; III-C",
+        "I-A; II-C; III-B",
+        "I-C; II-B; III-A",
+        "I-B; II-C; III-A"
+      ],
+      "correct": 0,
+      "e": "Segue a distinção usada na apostila.",
+      "why": [
+        "Segue a distinção usada na apostila.",
+        "Troca probabilidade, dano e ação.",
+        "Confunde os três conceitos.",
+        "Troca impacto e contramedida."
+      ],
+      "type": "assoc",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-155",
+      "l": 5,
+      "t": 1,
+      "p": "3–4",
+      "q": "A companhia quer coordenar fornecedores, integrar operações internas e acompanhar clientes. Qual sequência?",
+      "options": [
+        "SCM, ERP, CRM",
+        "CRM, SCM, ERP",
+        "ERP, CRM, SCM",
+        "BI, firewall, SGBD"
+      ],
+      "correct": 0,
+      "e": "Cada sistema tem o foco apresentado.",
+      "why": [
+        "Cada sistema tem o foco apresentado.",
+        "Inverte os focos.",
+        "Inverte os focos.",
+        "Não são equivalentes às categorias."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-156",
+      "l": 5,
+      "t": 1,
+      "p": "4",
+      "q": "Um sistema combina resultados operacionais para apoiar análise gerencial. Qual evolução é associada?",
+      "options": [
+        "Sistemas de conhecimento, como BI",
+        "Apenas sensores",
+        "Somente registros isolados",
+        "Controle físico de acesso"
+      ],
+      "correct": 0,
+      "e": "BI apoia conhecimento do negócio.",
+      "why": [
+        "BI apoia conhecimento do negócio.",
+        "Sensor coleta dados.",
+        "Registro isolado não descreve análise.",
+        "Controle físico tem outra finalidade."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-157",
+      "l": 5,
+      "t": 2,
+      "p": "5–7",
+      "q": "A direção precisa integrar processos e analisar informações para decisões. Qual divisão de papéis?",
+      "options": [
+        "ERP integra operações; BI apoia análise",
+        "BI substitui todo ERP; ERP só analisa",
+        "ERP é firewall",
+        "Ambos apenas modelos de banco"
+      ],
+      "correct": 0,
+      "e": "Integração e análise são complementares.",
+      "why": [
+        "Integração e análise são complementares.",
+        "Não são substitutos universais.",
+        "ERP é gestão integrada.",
+        "São sistemas informacionais."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-158",
+      "l": 5,
+      "t": 2,
+      "p": "7–8",
+      "q": "Vendas online serão conectadas aos sistemas internos. Qual decisão antes da implantação?",
+      "options": [
+        "Reavaliar vulnerabilidades e plano diretor",
+        "Manter análise anterior sem considerar a exposição",
+        "Considerar comércio eletrônico isolado por definição",
+        "Avaliar somente após incidente"
+      ],
+      "correct": 0,
+      "e": "Novas interfaces alteram exposição.",
+      "why": [
+        "Novas interfaces alteram exposição.",
+        "O contexto mudou.",
+        "A integração pode expor sistemas.",
+        "Avaliação deve orientar a implantação."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-159",
+      "l": 5,
+      "t": 3,
+      "p": "8–9",
+      "q": "Uma ferramenta incorpora conhecimento e regras de especialistas para diagnósticos. Qual abordagem?",
+      "options": [
+        "Sistema especialista",
+        "Data Warehouse como algoritmo",
+        "Firewall como sistema de conhecimento",
+        "Criptografia seletiva"
+      ],
+      "correct": 0,
+      "e": "Sistemas especialistas empregam conhecimento de domínio.",
+      "why": [
+        "Sistemas especialistas empregam conhecimento de domínio.",
+        "DW armazena dados para análise.",
+        "Firewall controla comunicações.",
+        "Criptografia protege conteúdo."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-160",
+      "l": 5,
+      "t": 3,
+      "p": "9–12",
+      "q": "Um modelo é ajustado a partir de exemplos, não somente regras explicitadas. Qual abordagem?",
+      "options": [
+        "Machine Learning",
+        "Controle de fluxo",
+        "ERP",
+        "Sistema especialista exclusivamente de regras fixas"
+      ],
+      "correct": 0,
+      "e": "ML aprende padrões com dados.",
+      "why": [
+        "ML aprende padrões com dados.",
+        "Fluxo é controle de circulação.",
+        "ERP integra processos.",
+        "O caso descreve aprendizado."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-161",
+      "l": 5,
+      "t": 3,
+      "p": "10–12",
+      "q": "I. Redes neurais podem aprender padrões. II. Deep Learning relaciona-se a redes profundas. III. Todo sistema de IA é ERP. Quais corretas?",
+      "options": [
+        "I e II",
+        "I e III",
+        "II e III",
+        "I, II e III"
+      ],
+      "correct": 0,
+      "e": "ERP e IA não são equivalentes.",
+      "why": [
+        "ERP e IA não são equivalentes.",
+        "III é falsa.",
+        "III é falsa e I verdadeira.",
+        "A terceira é incorreta."
+      ],
+      "type": "afirm",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-162",
+      "l": 5,
+      "t": 4,
+      "p": "13",
+      "q": "Uma análise não precisa identificar os indivíduos dos quais vieram dados pessoais. Que procedimento a aula enfatiza?",
+      "options": [
+        "Anonimização auditável quando apropriada",
+        "Preservar identificação desnecessária",
+        "Publicar registros pessoais",
+        "Ocultar visualmente o nome como garantia de anonimização"
+      ],
+      "correct": 0,
+      "e": "A aula destaca reduzir vínculo identificável quando possível.",
+      "why": [
+        "A aula destaca reduzir vínculo identificável quando possível.",
+        "Identificação desnecessária aumenta exposição.",
+        "Publicação pode violar privacidade.",
+        "Ocultar nome não garante anonimização."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-163",
+      "l": 5,
+      "t": 4,
+      "p": "14–15",
+      "q": "Um modelo sinaliza compra muito diferente do padrão habitual. Qual resposta corresponde à aula?",
+      "options": [
+        "Sinalizar para análise e possível proteção",
+        "Declarar fraude sem investigação",
+        "Ignorar todas as compras não habituais",
+        "Desativar demais controles"
+      ],
+      "correct": 0,
+      "e": "Outliers apoiam investigação.",
+      "why": [
+        "Outliers apoiam investigação.",
+        "Anomalia não prova fraude.",
+        "Desvios merecem avaliação.",
+        "IA não substitui todos os controles."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-164",
+      "l": 5,
+      "t": 5,
+      "p": "15–16",
+      "q": "Uma instrução de parada de máquina perde integridade. Qual impacto diferencia o ambiente industrial?",
+      "options": [
+        "Pode afetar produção, pessoas e meio ambiente",
+        "Somente a interface",
+        "Somente o sigilo do operador",
+        "Nenhuma consequência física possível"
+      ],
+      "correct": 0,
+      "e": "Dados industriais controlam processos físicos.",
+      "why": [
+        "Dados industriais controlam processos físicos.",
+        "Consequências vão além da interface.",
+        "O caso é de integridade.",
+        "A operação interage com o mundo físico."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-165",
+      "l": 5,
+      "t": 5,
+      "p": "16–17",
+      "q": "Um controlador industrial antigo precisa de atualização. Qual plano respeita as condições da aula?",
+      "options": [
+        "Programar parada e verificar compatibilidade e validação",
+        "Atualizar durante produção sem avaliar impacto",
+        "Usar sempre o mesmo processo de um editor de texto",
+        "Eliminar controles até atualizar"
+      ],
+      "correct": 0,
+      "e": "A aula destaca paradas e exigências de equipamentos.",
+      "why": [
+        "A aula destaca paradas e exigências de equipamentos.",
+        "Pode interromper processos críticos.",
+        "Ambiente fabril tem particularidades.",
+        "Remover controles agrava exposição."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-166",
+      "l": 5,
+      "t": 5,
+      "p": "17",
+      "q": "Qual finalidade da DMZ entre ambientes administrativos e de produção?",
+      "options": [
+        "Intermediar comunicação e reduzir exposição direta",
+        "Eliminar separação das redes",
+        "Armazenar exclusivamente relatórios históricos",
+        "Substituir todo controle de acesso"
+      ],
+      "correct": 0,
+      "e": "A zona intermediária auxilia segregação.",
+      "why": [
+        "A zona intermediária auxilia segregação.",
+        "Unificação contraria a finalidade.",
+        "Armazenamento analítico é outra função.",
+        "DMZ não substitui todos os controles."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-167",
+      "l": 5,
+      "t": 4,
+      "p": "13–15",
+      "q": "Associe I. Anonimização; II. Outlier; III. Investigação de acesso anômalo. A. Desvio; B. Redução de vínculo identificável; C. Análise antes da liberação.",
+      "options": [
+        "I-B; II-A; III-C",
+        "I-A; II-C; III-B",
+        "I-C; II-B; III-A",
+        "I-B; II-C; III-A"
+      ],
+      "correct": 0,
+      "e": "Cada conceito tem propósito distinto.",
+      "why": [
+        "Cada conceito tem propósito distinto.",
+        "Troca os três conceitos.",
+        "Confunde os três.",
+        "Troca detecção e investigação."
+      ],
+      "type": "assoc",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-168",
+      "l": 6,
+      "t": 1,
+      "p": "3–4",
+      "q": "Senha e impressão digital combinam quais aspectos de identificação?",
+      "options": [
+        "O que sabe e o que é",
+        "O que tem e o que faz",
+        "O que sabe e o que tem",
+        "Dois fatores de conhecimento"
+      ],
+      "correct": 0,
+      "e": "Senha é conhecimento; biometria é característica física.",
+      "why": [
+        "Senha é conhecimento; biometria é característica física.",
+        "Não há posse nem comportamento descrito.",
+        "Impressão digital não é objeto de posse.",
+        "Biometria não é conhecimento."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-169",
+      "l": 6,
+      "t": 1,
+      "p": "3",
+      "q": "Um vendedor consulta registros apresentados pela aplicação corporativa. Qual tipo de acesso?",
+      "options": [
+        "Indireto, mediado pelo sistema",
+        "Direto por visualizar informação",
+        "Criptográfico por definição",
+        "Exclusivamente biométrico"
+      ],
+      "correct": 0,
+      "e": "A aplicação intermedeia acesso ao recipiente.",
+      "why": [
+        "A aplicação intermedeia acesso ao recipiente.",
+        "Direto ocorre no próprio recipiente.",
+        "Criptografia não define esse tipo.",
+        "Biometria é identificação."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-170",
+      "l": 6,
+      "t": 1,
+      "p": "4–6",
+      "q": "Uma empresa quer proteger o conteúdo de um documento e permitir verificação de autoria. Quais recursos?",
+      "options": [
+        "Criptografia e assinatura digital",
+        "Assinatura e backup como sinônimos",
+        "Firewall e Data Mart",
+        "Certificação como sigilo automático do texto"
+      ],
+      "correct": 0,
+      "e": "Cifrar protege leitura; assinatura vincula autoria.",
+      "why": [
+        "Cifrar protege leitura; assinatura vincula autoria.",
+        "Backup não é assinatura.",
+        "Não cumprem as duas funções.",
+        "Certificar identidade não cifra texto automaticamente."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-171",
+      "l": 6,
+      "t": 1,
+      "p": "6–7",
+      "q": "Durante falha, atendimento alternativo continua enquanto a equipe restaura o banco. Quais planos?",
+      "options": [
+        "BCP para continuidade; DRP para recuperação",
+        "DRP para continuidade; BCP para recuperação",
+        "Ambos são criptografia",
+        "Nenhum se relaciona a incidentes"
+      ],
+      "correct": 0,
+      "e": "Continuidade e recuperação são complementares.",
+      "why": [
+        "Continuidade e recuperação são complementares.",
+        "Objetivos invertidos.",
+        "Não são algoritmos criptográficos.",
+        "Ambos preparam a empresa para falhas."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-172",
+      "l": 6,
+      "t": 2,
+      "p": "8–9",
+      "q": "Qual família de normas se relaciona à gestão da segurança da informação?",
+      "options": [
+        "ISO 27000",
+        "ISO 14000",
+        "ISO 22000",
+        "ISO 9000 como família específica de segurança"
+      ],
+      "correct": 0,
+      "e": "27000 é a família estudada.",
+      "why": [
+        "27000 é a família estudada.",
+        "14000 trata de gestão ambiental.",
+        "22000 é segurança alimentar.",
+        "9000 é gestão da qualidade."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-173",
+      "l": 6,
+      "t": 3,
+      "p": "10–11",
+      "q": "Um SGSI recém-implantado apresenta falhas na avaliação inicial. Qual conduta corresponde ao PDCA?",
+      "options": [
+        "Verificar resultados e agir para ajustar o plano",
+        "Manter plano imutável",
+        "Executar novamente sem verificar",
+        "Substituir risco por certificado"
+      ],
+      "correct": 0,
+      "e": "Melhoria contínua corrige avaliações e processos.",
+      "why": [
+        "Melhoria contínua corrige avaliações e processos.",
+        "Plano pode ser revisto.",
+        "Verificação faz parte do ciclo.",
+        "Certificação não substitui gestão."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-174",
+      "l": 6,
+      "t": 3,
+      "p": "11",
+      "q": "Após obter certificação, por que manter controles e auditorias periódicas?",
+      "options": [
+        "A conformidade requer manutenção",
+        "Certificado torna incidentes impossíveis",
+        "Auditoria externa elimina gestão interna",
+        "Certificado dispensa documentação"
+      ],
+      "correct": 0,
+      "e": "A aula descreve auditorias de manutenção.",
+      "why": [
+        "A aula descreve auditorias de manutenção.",
+        "Não garante ausência de incidentes.",
+        "A gestão interna continua.",
+        "Documentação integra os requisitos."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-175",
+      "l": 6,
+      "t": 4,
+      "p": "12–13",
+      "q": "Um solicitante conhece detalhes internos, mas pede acesso fora do procedimento. Qual reação é indicada?",
+      "options": [
+        "Manter o procedimento e verificar por via autorizada",
+        "Conceder pela familiaridade",
+        "Substituir política por confiança pessoal",
+        "Revelar mais informações restritas"
+      ],
+      "correct": 0,
+      "e": "Rigidez procedimental mitiga engenharia social.",
+      "why": [
+        "Rigidez procedimental mitiga engenharia social.",
+        "Familiaridade pode ser explorada.",
+        "Confiança não substitui controle.",
+        "Divulgação pode aumentar exposição."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-176",
+      "l": 6,
+      "t": 4,
+      "p": "14",
+      "q": "Usuário autenticado não possui permissão para excluir registros. Qual parte do Triplo A fundamenta a recusa?",
+      "options": [
+        "Autorização",
+        "Autenticação",
+        "Auditabilidade isoladamente",
+        "Disponibilidade"
+      ],
+      "correct": 0,
+      "e": "Autorização delimita recursos e ações.",
+      "why": [
+        "Autorização delimita recursos e ações.",
+        "Autenticação confirma identidade.",
+        "Auditabilidade registra e verifica.",
+        "Disponibilidade não concede permissão."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-177",
+      "l": 6,
+      "t": 4,
+      "p": "14",
+      "q": "A equipe precisa reconstruir quem acessou dados e quais alterações realizou. Qual aspecto é central?",
+      "options": [
+        "Auditabilidade (accounting na apostila)",
+        "Autorização exclusivamente",
+        "Autenticação exclusivamente",
+        "Criptografia exclusivamente"
+      ],
+      "correct": 0,
+      "e": "Registros permitem auditar ações e autoria.",
+      "why": [
+        "Registros permitem auditar ações e autoria.",
+        "Permissão não registra toda ação.",
+        "Identificação não registra operações por si só.",
+        "Criptografia não garante trilha de auditoria."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-178",
+      "l": 6,
+      "t": 5,
+      "p": "15–17",
+      "q": "Uma área busca gestão de serviços e outra governança alinhada ao negócio. Quais referências?",
+      "options": [
+        "ITIL e COBIT",
+        "COBIT e ITIL na ordem inversa",
+        "ATT&CK e Data Lake",
+        "ISO 22000 e CRM"
+      ],
+      "correct": 0,
+      "e": "ITIL trata serviços; COBIT governança.",
+      "why": [
+        "ITIL trata serviços; COBIT governança.",
+        "Focos invertidos.",
+        "Não correspondem aos objetivos.",
+        "Não são referências pertinentes."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-179",
+      "l": 6,
+      "t": 5,
+      "p": "17–18",
+      "q": "Qual associação de referências de segurança está alinhada ao material?",
+      "options": [
+        "ATT&CK: táticas e técnicas; CIS: controles e benchmarks; NIST CSF: estrutura de gestão de riscos cibernéticos",
+        "ATT&CK: gestão de vendas; CIS: bancos; NIST: editor",
+        "CIS e ATT&CK: ERP; NIST: CRM",
+        "Todos são exclusivamente normas de alimentos"
+      ],
+      "correct": 0,
+      "e": "São referências complementares de segurança.",
+      "why": [
+        "São referências complementares de segurança.",
+        "Não são ferramentas de vendas ou edição.",
+        "Não são ERP/CRM.",
+        "Não são normas de segurança alimentar."
+      ],
+      "type": "case",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "ssi-180",
+      "l": 6,
+      "t": 4,
+      "p": "12–14",
+      "q": "I. Procedimentos conhecidos mitigam engenharia social. II. Autenticação não implica acesso irrestrito. III. Registro de manipulações permite auditoria. Quais corretas?",
+      "options": [
+        "I, II e III",
+        "I e II apenas",
+        "II e III apenas",
+        "I e III apenas"
+      ],
+      "correct": 0,
+      "e": "As três refletem o material.",
+      "why": [
+        "As três refletem o material.",
+        "III também é correta.",
+        "I também é correta.",
+        "II também é correta."
+      ],
+      "type": "afirm",
+      "difficulty": "advanced"
     }
   ],
   "summaries": [
