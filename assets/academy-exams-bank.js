@@ -442,7 +442,7 @@ window.academyExamData={
       "l": 3,
       "t": 3,
       "p": "10–11",
-      "q": "Qual estratégia ajuda a recuperar dados de um banco após uma falha?",
+      "q": "Qual estratégia de preservação e recuperação de dados complementa a gestão do banco, considerando as regras de backup e recuperação discutidas nas aulas 4 e 6?",
       "options": [
         "Manter cópias de segurança e procedimentos de recuperação.",
         "Manter somente a cópia em uso.",
@@ -450,7 +450,7 @@ window.academyExamData={
         "Desabilitar o gerenciamento do banco."
       ],
       "correct": 0,
-      "e": "Preservação exige planejamento de cópias e recuperação dos dados."
+      "e": "A aula 3 discute preservação e disponibilidade; a aula 4, p. 16, cita regras de backup; a aula 6, p. 7, apresenta recuperação e redução de perdas. São controles complementares."
     },
     {
       "id": "ssi-27",
@@ -1042,7 +1042,7 @@ window.academyExamData={
       "l": 4,
       "t": 1,
       "p": "6",
-      "q": "Como se chama uma medida destinada a enfrentar vulnerabilidades ou ameaças?",
+      "q": "Como a aula denomina estratégias complementares destinadas a mitigar os impactos de um ataque que conseguiu explorar uma vulnerabilidade?",
       "options": [
         "Contramedida.",
         "Ameaça.",
@@ -1050,7 +1050,7 @@ window.academyExamData={
         "Ativo."
       ],
       "correct": 0,
-      "e": "Contramedidas são ações de proteção ou redução de riscos."
+      "e": "Na seção 1.4, contramedidas mitigam consequências do risco residual."
     },
     {
       "id": "ssi-67",
@@ -1132,7 +1132,7 @@ window.academyExamData={
       "l": 5,
       "t": 5,
       "p": "17",
-      "q": "Na divisão ISA apresentada, quantos níveis são separados pela DMZ entre redes de produção e não fabris?",
+      "q": "No modelo ISA apresentado na apostila, quantos níveis compõem as redes separadas pela DMZ?",
       "options": [
         "Seis níveis ao todo: quatro de produção e dois não fabris.",
         "Dois níveis ao todo.",
@@ -1140,7 +1140,7 @@ window.academyExamData={
         "Nenhuma divisão em níveis."
       ],
       "correct": 0,
-      "e": "A figura 8 apresenta a separação de seis níveis com uma zona intermediária."
+      "e": "A figura 8 e o texto descrevem quatro níveis de produção e dois níveis não fabris."
     },
     {
       "id": "ssi-73",
@@ -2435,7 +2435,7 @@ window.academyExamData={
       "l": 3,
       "t": 5,
       "p": "15–16",
-      "q": "Uma política impede circulação de informação entre níveis de classificação incompatíveis. Qual controle se relaciona?",
+      "q": "Uma política impede que usuários autorizados repassem informações confidenciais a terceiros sem autorização. Qual controle se relaciona?",
       "options": [
         "Controle de fluxo",
         "Controle de inferência",
@@ -2443,11 +2443,11 @@ window.academyExamData={
         "OLAP"
       ],
       "correct": 0,
-      "e": "Fluxo restringe circulação conforme regras.",
+      "e": "Controle de fluxo limita o vazamento secundário de informações.",
       "why": [
-        "Fluxo restringe circulação conforme regras.",
-        "Inferência trata de dedução.",
-        "Condensação resume.",
+        "Controle de fluxo limita o vazamento secundário de informações.",
+        "Inferência trata de identificação ou dedução de dados sensíveis.",
+        "Condensação resume dados.",
         "OLAP apoia análise."
       ],
       "type": "case",
@@ -3567,6 +3567,38 @@ window.academyExamData={
       "Guardião das Normas",
       "#c6a7f8",
       "crown"
+    ]
+  ],
+  "quickSheet": [
+    [
+      "Aula 1 · Informação e segurança",
+      "Dado → informação → conhecimento. Graus de sigilo: pública, reservada, confidencial. Níveis: operacional (tarefas), gerencial (decisões táticas), estratégico (alta gestão). Ciclo: produção, manuseio, armazenamento, transporte, descarte. Sete características: confidencialidade, integridade, disponibilidade, autenticidade, irretratabilidade, privacidade e auditabilidade. Não confundir disponibilidade com acesso público.",
+      "p. 12–17"
+    ],
+    [
+      "Aula 2 · Qualidade e construção",
+      "Relevância = utilidade; precisão = exatidão necessária; confiabilidade = origem; temporalidade = momento oportuno. Conversão: contextualização, categorização, cálculo, correção, condensação. Pré-tratamento: imperfeição (sensor/posição), inconsistência (valores atípicos), discrepância (sensores divergentes). Pirâmide: dados, informação, conhecimento, inteligência. Firewall controla tráfego; antivírus e antispyware combatem ameaças específicas.",
+      "p. 8–17"
+    ],
+    [
+      "Aula 3 · Bancos de dados",
+      "SGBD gerencia dados; DBA administra e DBP projeta. Metadados descrevem registros; JOIN relaciona tabelas. Integridade: detecção de erros; disponibilidade: filas e latência. DW reúne dados para análise e compartilhamento; Mart é recorte; Lake inclui dados brutos e estruturados no modelo da aula. Quatro controles: acesso, inferência, fluxo e criptografia.",
+      "p. 4–16"
+    ],
+    [
+      "Aula 4 · Gestão de segurança",
+      "Vulnerabilidade = fragilidade; ameaça = possível exploração; risco = probabilidade estimada no modelo; impacto = dano. Matriz didática: graus 1–5 multiplicados (ex.: 4×3=12). Ataque passivo busca acesso indevido; ativo subtrai ou modifica dados. Contramedidas mitigam impacto residual. Menor privilégio, profundidade, elo mais fraco, participação universal, simplicidade e diversidade. CIO: informação/TI; CSO: segurança. SGSI: pessoas, processos, tecnologia. Plano diretor orienta; PSI estabelece condutas.",
+      "p. 3–17"
+    ],
+    [
+      "Aula 5 · Sistemas e IA",
+      "SCM: fornecedores; ERP: operações integradas; CRM: clientes; BI: análise decisória. Sistemas especialistas usam conhecimento do domínio; ML aprende padrões; Deep Learning usa redes profundas. Anonimização quando apropriada; outlier pede investigação, não comprova ataque. Indústria: integridade e disponibilidade afetam operação física; planejar atualização. ISA: seis níveis (4 de produção, 2 não fabris), separados por DMZ.",
+      "p. 3–17"
+    ],
+    [
+      "Aula 6 · Controles e normas",
+      "Identificação: saber, ter, ser, fazer. Criptografia protege confidencialidade; assinatura digital vincula autoria verificável. BCP mantém negócio, DRP recupera operação normal. Família ISO 27000; 27001: requisitos do SGSI; PDCA e auditorias de manutenção. Triplo A: autenticação, autorização, auditabilidade (accounting). Engenharia social: seguir procedimentos. ITIL: serviços; COBIT: governança; ATT&CK: táticas/técnicas; CIS: controles/benchmarks; NIST CSF: gestão de risco cibernético.",
+      "p. 3–18"
     ]
   ]
 };

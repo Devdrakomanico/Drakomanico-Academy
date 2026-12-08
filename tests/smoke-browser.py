@@ -42,6 +42,24 @@ try:
             assert page.locator("[data-asc-cert]:disabled").count() == 3
             fit()
             page.locator('#view [data-go="home"]').click()
+            page.locator('#view [data-go="exams"]').click()
+            assert page.locator("#view h1").inner_text().endswith("Arena de provas")
+            assert page.locator(".exam-card").count() == 6
+            fit()
+            page.locator('[data-exam-action="sheet"]').click()
+            assert page.locator(".exam-sheet .exam-summary-topic").count() == 6
+            fit()
+            page.locator('[data-exam-start="quick:0"]').click()
+            assert "1/12" in page.locator(".exam-hud").inner_text()
+            page.locator(".exam-options button").first.click()
+            assert page.locator(".exam-feedback").count() == 1
+            fit()
+            page.once("dialog", lambda dialog: dialog.accept())
+            page.locator('[data-exam-action="finish"]').click()
+            assert page.locator(".exam-result").count() == 1
+            page.locator('[data-exam-filter="wrong"]').click()
+            assert page.locator(".exam-review").count() >= 11
+            page.locator('#view [data-go="home"]').click()
             page.locator("#academy-search").click()
             page.locator("#grim-query").fill("hitbox")
             assert page.locator("#grim-results").get_by_text("Hitbox / hurtbox", exact=True).count() == 1
