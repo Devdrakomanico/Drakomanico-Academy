@@ -24,6 +24,15 @@ try:
             def fit():
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (width, page.locator("#crumb").inner_text())
             fit()
+            # Direct subject URL on a fresh document, including reload.
+            page.goto(url + "?area=seguranca-da-informacao")
+            assert page.locator(".exam-card").count() == 6
+            fit()
+            page.reload()
+            assert page.locator(".exam-card").count() == 6
+            page.goto(url + "?area=desconhecida")
+            assert "trilha" in page.locator("#view h1").inner_text().lower()
+            page.goto(url)
             # Beta: landing, opt-in feedback and all three tracks.
             assert page.locator(".beta-feedback .beta-link").count() == 1
             assert "issues/new?template=feedback-beta.md" in page.locator(".beta-link").get_attribute("href")
@@ -50,7 +59,7 @@ try:
             assert page.locator("[data-asc-cert]:disabled").count() == 3
             fit()
             page.locator('#view [data-go="home"]').click()
-            page.locator('#view [data-go="exams"]').click()
+            page.locator('#view [data-go="exams"]').first.click()
             assert page.locator("#view h1").inner_text().endswith("Arena de provas")
             assert page.locator(".exam-card").count() == 6
             fit()
@@ -64,7 +73,7 @@ try:
             fit()
             # Reload and resume without losing the answered question.
             page.reload()
-            page.locator('#view [data-go="exams"]').click()
+            page.locator('#view [data-go="exams"]').first.click()
             page.locator('[data-exam-action="resume"]').click()
             assert "1 respondidas" in page.locator(".exam-hud + .bar + .labnote").inner_text()
             assert page.locator(".exam-feedback").count() == 1
