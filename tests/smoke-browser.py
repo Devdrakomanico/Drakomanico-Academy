@@ -33,6 +33,28 @@ try:
             page.goto(url + "?area=desconhecida")
             assert "trilha" in page.locator("#view h1").inner_text().lower()
             page.goto(url)
+            # Provas 2: direct URL, study, timed exam, resume and correction.
+            page.goto(url + "?area=inovacao-tecnologica")
+            assert page.locator("#view h1").inner_text().endswith("Inovação Tecnológica")
+            assert page.locator(".exam-card").count() == 4
+            fit()
+            page.locator('[data-it-summary="3"]').click()
+            assert page.locator(".exam-summary-topic").count() == 5
+            fit()
+            page.locator('[data-it-action="home"]').click()
+            page.locator('[data-it-start="mixed20:0:0"]').click()
+            assert "1/20" in page.locator(".exam-hud").inner_text()
+            page.locator(".exam-options button").first.click()
+            assert page.locator(".exam-feedback").count() == 0
+            page.reload()
+            page.locator('[data-it-action="resume"]').click()
+            assert "1 respondidas" in page.locator(".exam-hud + .bar + .labnote").inner_text()
+            page.once("dialog", lambda dialog: dialog.accept())
+            page.locator('[data-it-action="finish"]').click()
+            assert page.locator(".exam-result").count() == 1
+            assert page.locator(".exam-review").count() == 20
+            fit()
+            page.goto(url)
             # Beta: landing, opt-in feedback and all three tracks.
             assert page.locator(".beta-feedback .beta-link").count() == 1
             assert "issues/new?template=feedback-beta.md" in page.locator(".beta-link").get_attribute("href")
