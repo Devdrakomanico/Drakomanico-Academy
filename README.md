@@ -63,3 +63,6 @@ Para testar localmente: `python -m http.server 8000` e abrir http://localhost:80
 
 ## Beta 1.0.1 — acesso direto à disciplina
 [Segurança da Informação / Arena de provas](https://devdrakomanico.github.io/Drakomanico-Academy/?area=seguranca-da-informacao). O parâmetro de entrada abre a Arena quando a página carrega, sem exigir rota de servidor; também funciona com index.html local. A navegação interna permanece inalterada e recarregar o link abre novamente a Arena. Os 180 itens e dados locais não foram modificados.
+
+## Beta 1.1 | Provas 2 — Inovação Tecnológica
+[Acesso direto](https://devdrakomanico.github.io/Drakomanico-Academy/?area=inovacao-tecnologica). Banco independente com 129 questões, 4 apostilas e 16 temas. A Arena original permanece intacta.
